@@ -1,0 +1,17 @@
+Revise the SECOND attached image, the physician turnaround. First attachment is only the game mesh style. MAJOR anatomical change requested: make this man profoundly unsettling, extremely elongated, withered and bony, like a living man who has spent decades underground. Visibly DIFFERENT from the second image. Tiny gaunt head above an unnaturally long thin exposed sinewy pallid neck rising from the collar. Make face strikingly cadaverous but still human with razor high cheekbones projecting above deep angular hollow grey cheek planes, deep dark sunken eye sockets with tiny watchful light grey eyes, pinched temples, severe sharp chin, narrow compressed mouth. Eliminate beard. Angular protruding shoulder bones and elbows, drastically narrow rib cage and waist, long spindly forearms and long bony gloved fingers reaching nearly to knees, long thin shins. Erect ominous stance. Retain flat black scholar cap, diagonal wrapped bib with one brass buckle at viewer left in front, straps crossed at back, belt and split long apron. Keep exactly four evenly spaced matched full-body views front, rear, side, front three-quarter on a white landscape sheet, head to boots with clear margins, empty hands, no tools. Actual flat shaded coarse angular polygonal 3D mesh like first reference. No skeleton, no undead effects, no fangs, no magic, no outline drawing.
+
+The Pallid Physician, gaunt older human male chief surgeon, unusually tall and narrow 2.25m, 9.5 heads, flat black academic cap, high closed collar, muted dark teal tailored robe, overlapping warm grey linen split surgical apron, long dark gloves, narrow leather belt, boots, erect columnar body with angular shoulders and elongated legs,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+four view approval turnaround, pure white background, flat even
+neutral light
+
+Negative prompt per individual view:
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+

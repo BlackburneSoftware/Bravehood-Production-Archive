@@ -1,0 +1,17 @@
+One white landscape pose sheet of exactly six full-body poses of the SAME gaunt chief physician in two aligned rows of three. First reference for style, SECOND reference is exact approved character, third reference is the only tool. Preserve bony very long limbs, short neck, dark green and ivory apron. All hold the same slotted staff (69 percent of his height) in their RIGHT hand. Three columns, two rows. TOP left winding up for a thrust pulling elbow back with weapon aimed forward, TOP middle summoning with empty left arm raised overhead and staff upright, TOP right crouched low sweeping the staff tip near ground with left arm for balance. BOTTOM left recovery weight shifted back with weapon lowered, BOTTOM middle left hand folding back onto chest with staff held upright, BOTTOM right straightening from crouch drawing weapon back to side. Clear spacing, no overlap, no scene, no effects. Six isolated figures only.
+
+The Pallid Physician, gaunt older human male chief surgeon, unusually tall and narrow 2.25m, 9 heads, flat black academic cap, high closed collar, muted dark teal tailored robe, overlapping warm grey linen split surgical apron, long dark gloves, narrow leather belt, boots, erect columnar body with angular shoulders and elongated legs,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+two row six pose approval sheet, pure white background, flat even
+neutral light
+
+Negative prompt per individual view:
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+

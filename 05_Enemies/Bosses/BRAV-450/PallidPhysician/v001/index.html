@@ -1,0 +1,25 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BRAV-450 · The Pallid Physician</title>
+<style>
+body{max-width:1120px;margin:auto;padding:3vw;font:16px/1.55 system-ui;color:#193731;background:#f4f3ed}h1,h2{font: bold 2em Georgia;margin:1em 0 .4em}h1{font-size:clamp(32px,6vw,70px);margin:12px 0}a{color:#805122}img{width:100%;display:block}small{letter-spacing:2px}section{background:white;padding:2%;margin:16px 0}td,th{padding:10px;text-align:left;border-bottom:1px solid #c7cdc7}table{border-collapse:collapse;width:100%}.scale{display:flex;justify-content:center;background:white;align-items:end;overflow:hidden;position:relative}.scale img{position:relative;mix-blend-mode:multiply;flex:none}.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pair img{max-height:580px;object-fit:contain}.scale:before{position:absolute;content:'';width:100%;height:1px;background:#c8d1cb;top:var(--eye)}button{font:inherit;padding:6px 15px;background:#234e42;color:white;border:0;cursor:pointer}section{break-inside:avoid}
+</style>
+<small>BRAVEHOOD　 /　 D1 · F3　 /　 BRAV-450　 /　 A v003</small>
+<h1>The Pallid Physician</h1>
+<b>Başhekim · K10</b>　 Kullanıcının seçtiği A v003, kısa boyunlu sürüm. Kullanıcı her iki Tripo PNG’sini 24.12.2026 tarihinde onayladı. Ömer’in teknik kontrolü bekleniyor.
+<section><img src="A_Views_v003.png" alt="Ön, arka, yan ve üç çeyrek">Ön · Arka · Yan · 45°　 /　 <a href="BRAV-450_ABC_v001.png">Üç siluet</a>　 <a href="A_Views.png">İlk renk</a>　 <a href="A_Views_v002.png">Uzun boyun</a>　 <a href="BRAV-450_Secim.md">Kararlar</a></section>
+<h2>Boy ve okunurluk</h2>
+<p>Soldan sağa Knight 1,59 m · Başhekim 2,25 m · Head Matron ≈2 m (BRAV-142 v003). Başlıklar dahil. Görüntülerdeki boşluk çıkarılarak ayaklar aynı düzleme hizalandı.</p>
+<button onclick="draw(0)">Aynı ölçek</button> <button onclick="draw(20)">20 m · K10</button> <button onclick="let s=document.querySelector('.scale');s.style.filter=s.style.filter?'':'grayscale(1)'">Rengi aç / kapat</button>
+<section><div class="scale"></div><output></output></section>
+<p>K10 ekseninde kamera (0,20), hedef (0,40). Çizgi 1,50 m varsayımsal göz hizası. Yatay görüş 70°. Mesafe modu perspektif boyunu hesaplar. K10 ışığı, örtülme ve oyun kamerası Unity içinde sınanmadı.</p>
+<script>
+let distance=0;function draw(d){distance=d;let s=document.querySelector('.scale'),w=s.clientWidth,p=d?w/(2*d*Math.tan(35*Math.PI/180)):w*.21,h=w*.5625,b=d?h/2-1.5*p:h*.09;s.style.height=h+'px';s.style.setProperty('--eye',h-b-p*1.5+'px');s.innerHTML='';
+for(let [src,m,n,base,width] of [['Knight',1.59,853,86,1024],['Body',2.25,1709,208,724],['HeadMatron',2,1221,17,1254]]){let i=new Image();i.src=src+'.png';i.alt=src;i.style.width=width*p*m/n+'px';i.style.bottom=b-base*p*m/n+'px';s.append(i)}document.querySelector('output').value=(d?'20 m':'Yakın karşılaştırma')+' · Başhekim '+Math.round(p*2.25)+' px'}draw(0);onresize=()=>draw(distance)
+</script>
+<h2>Üç faz · tek beden</h2>
+<section><img src="Poses.png" alt="Saldırı, çağrı, alan kontrolü"><table><tr><th></th><th>01 · Saldırı</th><th>02 · Çağrı</th><th>03 · Alan kontrolü</th></tr><tr><td>Üst</td><td>Dirseği geriye al, ucu hedefe çevir.</td><td>Sol eli başın üzerine kaldır.</td><td>Çök, ucu zemine yaklaştır.</td></tr><tr><td>Alt</td><td>Ağırlığı geriye ver.</td><td>Sol eli göğse indir.</td><td>Doğrul, değneği yana çek.</td></tr></table></section>
+<h2>Tripo · iki bağımsız girdi</h2>
+<div class="pair"><a href="Tripo/BRAV-450_PallidPhysician_45.png"><img src="Tripo/BRAV-450_PallidPhysician_45.png">01 · Başhekim PNG</a><a href="Tripo/BRAV-450_SurgicalStaff_45.png"><img src="Tripo/BRAV-450_SurgicalStaff_45.png">02 · Cerrahi değnek PNG</a></div>
+<p><b>Ömer için kontrol</b>　Pozlarda özellikle çağrı sırasında değnek uzunluğu ve tutuş değişiyor. 1,55 m uzunluk ve alt uçtan 0,55 m pivot önerisini esas al. PNG’deki deri sargının merkezi yaklaşık 0,47 m. A pozu el açıklığı, gövde eni ve sap çapı model ölçeğinde ayrıca kontrol edilmeli. İnce bağlar ve etek uçları Blender’da tamamlanacak.</p>
+<p><a href="Parcalar.csv">Parça ve bağlantı listesi</a> · <a href="BRAV-450_Olcu_v001.pdf">İlk ölçü paftası</a> · <a href="https://blbrn-team.atlassian.net/browse/BRAV-450">Jira</a></p>
+<details><summary>Stil karşılaştırması</summary><div class="pair"><img src="BOARD_Character.png"><img src="A_Views_v003.png"><img src="BOARD_Environment.png"><img src="Staff.png"></div></details></html>

@@ -1,0 +1,48 @@
+<!doctype html><html lang="tr"><meta charset="utf-8">
+<title>BRAV-450 · The Pallid Physician · Ölçü ve tasarım kararı</title>
+<style>
+@page{size:A3 landscape;margin:14mm}
+*{box-sizing:border-box}body{margin:0 auto;max-width:1480px;color:#192f32;font:16px/1.4 "Segoe UI",sans-serif;print-color-adjust:exact}
+header,footer,main,.row{display:grid;gap:28px;grid-template-columns:1fr 1fr}header,footer{grid-template-columns:2fr 1fr;align-items:center;border-block:2px solid #235851;padding:13px 0}
+h1,h2,p{margin:0}h1{font: bold 43px Georgia}h2{font: bold 23px Georgia;color:#245b53;margin:18px 0 8px}
+strong,small{font-weight:700;letter-spacing:1px;color:#246158}aside{background:#f6ecdf;color:#813f20;padding:12px 16px}table{width:100%;border-collapse:collapse;font:inherit;font-variant-numeric:tabular-nums}td,th{padding:7px 9px;text-align:left;border-bottom:1px solid #b9c9c5;vertical-align:top}th{background:#224c49;color:white}td:first-child{font-weight:600;white-space:nowrap}p{margin:6px 0}footer{margin-top:16px;font-size:14px}a{color:inherit}code{font-size:14px}.row{gap:14px}.row p{background:#edf3f0;padding:10px} @media screen{body{padding:24px}}@media screen and (max-width:950px){main,header,footer,.row{display:block}body{font-size:14px}section{overflow:auto}}
+@media print{body{font-size:15px;line-height:1.32}td,th{padding:6px 8px}h2{margin-top:14px}}</style>
+<header><div><small>BRAVEHOOD　 /　 D1　·　 F3　 /　 LAZARETTO　 /　 K10　　 BRAV-450　·　 v001</small>
+<h1>The Pallid Physician</h1>Başhekim　 /　 Ölçü ve tasarım paftası　 /　 24.12.2026</div>
+<aside><b>Görsel üretim kapalı</b><br>Mustafa’nın kapsam ve yön kararı, Ömer’in ölçü doğrulaması ve kayıtlı görsel üretim izni bekleniyor.</aside></header>
+<main><section>
+<h2>01　Ölçek ve yerleşim</h2>
+<p><b>F</b> kaynakta sabit girdi　 <b>D</b> hesaplanan　 <b>P</b> öneri　 ·　 Metre, en × derinlik × yükseklik</p>
+<table><tr><th>Girdi</th><th>Ölçü</th><th>Karşılaştırma</th></tr>
+<tr><td>F　Knight</td><td>1,59 boy</td><td>D　Başhekim 0,66 daha uzun, boy oranı 1,42.</td></tr>
+<tr><td>P　K10</td><td>Ø36 × 12 yükseklik</td><td>Merkez X,Z = (0,32). İç Ø16 boş kalır.</td></tr>
+<tr><td>D　Çevre</td><td>18 − 8 = 10</td><td>Halka genişliği. Çağrı ve alan pozlarını burada da kıyasla.</td></tr>
+<tr><td>F　Atlas v01</td><td>4 × 4 net geçiş</td><td>D1 koridor eni 4. Yerel Y=0, kuzey +Z.</td></tr>
+<tr><td>D　Bağlantılar</td><td>Her biri 8 uzunluk</td><td>X=0 üzerinde K09 → K10 Z 6–14, K10 → K11 Z 50–58. Tek çıkış K11.</td></tr></table>
+<h2>02　Parça ayrımı ve bağlantılar</h2>
+<table><tr><th>Parça / P</th><th>Ölçü / P</th><th>Malzeme ve taşıma / P</th></tr>
+<tr><td>01　Gövde</td><td>0,88 × 0,65 × 2,25</td><td>Keten içlik, çapraz kapanan kalın önlük ve katlı omuzluk tek gövdede. Kök iki taban arasında, zeminde.</td></tr>
+<tr><td>02　Cerrahi değnek</td><td>0,18 × 0,12 × 1,55</td><td>Koyu ahşap sap, mat çelik uç ve pirinç bilezik tek parça. Sağ elde dik, uç yukarı. Sol el serbest.</td></tr>
+<tr><td>02a　Kavrama</td><td>Ø0,035 × 0,14 boy</td><td>Sap üzerinde alt uçtan 0,48–0,62. Pivot 0,55’te, sağ avuç merkezinde. Üstte 1,00 kalır (D).</td></tr></table>
+<p><b>Tekrar kullanım</b>　01 ve 02 üç fazda da aynı kalır. 02a sapın bir bölgesidir. İnce önlük bağları ve etek uçları Blender’da tamamlanır. Ayrı aksesuar veya zincir önerilmiyor.</p>
+<h2>03　Geçiş kontrolü</h2>
+<p><b>D</b>　Ortalanmış gövdenin iki yanında 1,56, üstünde 1,75 kalır. <b>P</b>　Avuç yerden 1,05’te, değnek ile beden arasında 0,10 açıklık varsayılır.</p>
+<p><b>D</b>　Dik değnek 0,50–2,05 arasında kalır. Toplam en 0,88 + 0,10 + 0,18 = 1,16. Gövde ortadayken sağ boşluk 1,28. Kol açılımı ve hareket payı ölçülmedi. Bunlar rig veya çarpışma sınırları değildir.</p>
+</section><section>
+<h2>04　Bakım ve deney aynı elde</h2>
+<div class="row"><p><strong>HEAD MATRON　 /　 F1</strong><br>Perfected Ward’ın başhemşiresi. Karşılaştırmada mevcut modeli kullan. Ward Matron’un 1,95 m boyunu bu modele aktarma.</p>
+<p><strong>BAŞHEKİM　 /　 F3</strong><br>Omuzdan bele inen geniş önlük katı, kol ile gövde arasındaki açıklık ve uzun ince alet uzaktan seçilsin. Sol el hastayı inceler gibi açık.</p></div>
+<p><b>İzin sonrası üç siyah siluet için öneriler</b>　A · Dar omuz, dik gövde, alet yanda düşey. B · Geniş üst kat, öne eğilen boyun, alet ileri çapraz. C · Uzun etek, geriye yüklenen gövde, alet alçakta. Öncelik B. Öne uzanan baş ve çapraz alet muayene hareketini vurgular.</p>
+<h2>05　Aynı bedenle üç faz / P</h2>
+<table><tr><th>Faz</th><th>Hazırlık ve eylem</th><th>Toparlanma</th></tr>
+<tr><td>1　Saldırı</td><td>Sağ dirsek geriye çekilir, uç hedefle aynı hizaya gelir. Gövde öne hamle yapar.</td><td>Uç aşağı iner, ağırlık arka ayağa döner.</td></tr>
+<tr><td>2　Çağrı</td><td>Sol avuç baş üzerine açılır. Sağ el değneği dik tutar. Bakış çağrı yönüne döner.</td><td>Sol el göğse kapanır, bakış oyuncuya döner.</td></tr>
+<tr><td>3　Alan</td><td>Dizler kırılır. Uç zemine yaklaşır ve geniş bir yay çizer. Sol kol denge için açılır.</td><td>Yay kapanır, değnek yana alınır ve gövde doğrulur.</td></tr></table>
+<p><b>Okunurluk testi</b>　K10’da aynı zeminde Knight ve Head Matron ile göz hizasında karşılaştır. 20 m için kamera (0,20), başhekim (0,40) X,Z. Renk ve efekt kapalıyken gözlemci rolü ve üç hazırlığı ayırt edebilmeli.</p>
+<h2>06　Karar bekleyen konular</h2>
+<p><b>Mustafa</b>　BRAV-71’in alfa önceliği faz 1. BRAV-450 için üç poz, tek beden ve tek alet kapsamı uygun mu? Önlük gövdeye bağlı kalsın mı? A/B/C yönleri ve siluet üretimi onaylanıyor mu?</p>
+<p><b>Ömer</b>　Atlas v01 geçişleri ve K10 ölçüleri güncel mi? 0,88 m en hangi pozda ölçüldü? Sağ avuç yüksekliği, sap çapı, pivot, hareket payı ve Head Matron referans modeli doğrulanabilir mi?</p>
+<p><b>İzin sonrası</b>　Siluet seçimi → renkli ön, arka, yan, 45° ve poz paftası → Mustafa’nın pafta onayı → ayrı beyaz zeminli 45° PNG’ler → Mustafa’nın girdi onayı ve Ömer’in dosya kontrolü.</p>
+</section></main>
+<footer><div><b>Kaynaklar</b>　<a href="https://blbrn-team.atlassian.net/browse/BRAV-450">BRAV-450</a> · <a href="https://blbrn-team.atlassian.net/browse/BRAV-445">BRAV-445 / Atlas v01</a> · <a href="https://blbrn-team.atlassian.net/browse/BRAV-71">BRAV-71</a> · AI/ ENEMIES, DECISIONS, RELEASE_PLAN, CHARACTERS, ENVIRONMENT_BIBLE, ART_DIRECTION ve TRIPO_REFERENCE_GENERATION<br>Üretimde ilgili referans panosunu ekle, stil ve negatif metinlerini aynen kullan. İki stil uyumsuzluğunda dur ve iki denemeyi incelemeye sun.</div>
+<div><b>Planlanan Tripo dosyaları</b><br><code>01　BRAV-450_PallidPhysician_45.png<br>02　BRAV-450_SurgicalStaff_45.png</code></div></footer></html>

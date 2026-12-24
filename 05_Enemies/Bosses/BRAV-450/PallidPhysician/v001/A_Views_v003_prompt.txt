@@ -1,0 +1,17 @@
+Precision edit SECOND attached image: shorten only the exposed neck by about one third in EACH of the four projections. Bring head closer to shoulders leaving a visible thin neck only HALF a face high between jaw and green collar. Leave every other feature absolutely unchanged. Same deeply hollow cheeks, sunken eyes, tiny cap, gaunt older man, same long spindly skeletal arms and fingers and angular elbows, pointed shoulders, dark green sleeves, wrap apron with brass buckle and crossed straps at back, very slim legs. Do not bulk him up. Same horizontal white front/back/profile/three-quarter sheet, boots to cap. First reference is style only.
+
+The Pallid Physician, gaunt older human male chief surgeon, unusually tall and narrow 2.25m, 9.5 heads, flat black academic cap, high closed collar, muted dark teal tailored robe, overlapping warm grey linen split surgical apron, long dark gloves, narrow leather belt, boots, erect columnar body with angular shoulders and elongated legs,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+four view approval turnaround, pure white background, flat even
+neutral light
+
+Negative prompt per individual view:
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+

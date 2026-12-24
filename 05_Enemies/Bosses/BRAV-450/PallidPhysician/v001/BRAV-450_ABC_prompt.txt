@@ -1,0 +1,20 @@
+Make ONE landscape design review sheet of THREE DISTINCT ALTERNATIVE SILHOUETTES of one and the same boss, side by side left to right, all solid pure black fills without ANY interior detail, absolutely white background. No letters, no shadows, no lines. Only the angular contours and negative spaces matter. Reference attached is for underlying faceted anatomy and period only. Show each head to foot with generous separation, matched baseline, 3/4 towards viewer's left. Same surgical instrument in right hand on viewer left, long slim straight shaft with a small distinctive elongated slotted lancet tip and blunt butt, total length 69% of body height, separate from body contour. Empty hand slightly open. No fantasy armor, no bird beak, no wizard hat.
+Left A: very tall, lean column, erect, narrow shoulders, small flat scholar cap, slim split apron ending below knees, staff perfectly upright beside him.
+Center B: weight forward, prominent bare angular balding head thrust forward to examine, broad stepped double cloth shoulder mantle, short wide sleeves, nipped waist, overlapping staggered knee-length apron tabs, legs apart, instrument angled upwards away from body. 
+Right C: chest drawn back, high standing collar, tall narrow torso, wide flared bell skirt of layered ankle-length surgical robes, instrument held low obliquely out to side, tip down.
+Underlying model specification (render ONLY its solid black silhouettes, three alternatives required on this sheet):
+Pallid Physician, tall mature human male chief surgeon, 7.5 heads, layered heavy linen surgery apron and long surgical probe, stepped cloth layers and an isolated slender instrument,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+three-option black silhouette approval sheet, pure white background, flat even
+neutral light
+
+Negative prompt for each individual design:
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+

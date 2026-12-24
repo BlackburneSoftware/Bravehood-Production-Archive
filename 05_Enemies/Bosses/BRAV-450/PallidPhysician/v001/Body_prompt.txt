@@ -1,0 +1,17 @@
+Extract ONLY the fourth rightmost view of the SECOND image as a clean single character game model reference in 1024x3072 tall portrait PNG. First image materials and polygon planes only. Exact same extremely gaunt angular human with hollow cheeks short neck and bony thin arms as in second reference. Keep proportions! Move arms outward into a neutral A pose with clear white gaps both sides, relaxed empty hands, subtly separated boots. Reproduce the flat cap, single brass chest buckle, belt, split apron. No instrument. Camera chest height, near orthographic 45 degrees. Whole body centered with 10% margin over head and under boots, pure #FFFFFF white with no shadows. Avoid: text, letters, signage, logo, banner, other people, props, room, wall, floor, ground, cast shadow, fog, smoke, glow, bloom, light rays, coloured light, electric lamp, light bulb, rivets, steel plate, gears, pipes, gauge, rails, cropped, multiple objects, collage, wide angle, perspective distortion
+
+The Pallid Physician, gaunt older human male chief surgeon, unusually tall and narrow 2.25m, 9 heads, flat black academic cap, high closed collar, muted dark teal tailored robe, overlapping warm grey linen split surgical apron, long dark gloves, narrow leather belt, boots, erect columnar body with angular shoulders and elongated legs,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+one 45° Tripo view, pure white background, flat even
+neutral light
+
+Negative prompt per individual view:
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
