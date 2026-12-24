@@ -1,0 +1,9 @@
+﻿Kod;No;PNG;Parça;En P (m);Derinlik P (m);Yükseklik P (m);Malzeme P;Bağlantı P;Durum
+C01;01;BRAV-456_C01_Body_45.png;Beden;0,64;0,46;1,80;Kısa yün üstlük, geniş deri omuzluk;İki taban arası, Y=0. Eller boş.;Kullanıcı onayladı • Ömer kontrolü bekleniyor
+C01;02;BRAV-456_C01_Shield_45.png;Kısa kalkan;0,48;0,12;0,72;Ahşap tabla, mat pirinç kenar;Sol el, arka yüz ortası. Dikey kalkanı gövdenin soluna al.;Kullanıcı onayladı • Ömer kontrolü bekleniyor
+C02;01;BRAV-456_C02_Body_45.png;Beden;0,51;0,40;1,74;Dik yakalı ağır keten, dar deri başlık;İki taban arası, Y=0. Eller boş.;Kullanıcı onayladı • Ömer kontrolü bekleniyor
+C02;02;BRAV-456_C02_Visor_45.png;Vizör;0,26;0,26;0,15;Karartılmış demir, pirinç menteşe;Şakakları birleştiren enine eksen. Kapalı konumda başlığın üzerine oturur.;Kullanıcı onayladı • Ömer kontrolü bekleniyor
+C03;01;BRAV-456_C03_Body_45.png;Beden;0,50;0,39;1,62;Kısa etekli keten ceket, deri kemer;İki taban arası, Y=0. Eller boş.;Kullanıcı onayladı • Ömer kontrolü bekleniyor
+C03;02;BRAV-456_C03_Satchel_45.png;Çanta;0,32;0,14;0,25;Kalın deri kutu, tokalı kapak;Sağ kalça, üst iç köşe. Askı sol omuzdan çapraz iner. Kapak kapalı.;Kullanıcı onayladı • Ömer kontrolü bekleniyor
+C04;01;BRAV-456_C04_Body_45.png;Beden;0,83;0,56;2,02;Ağır yün önlük, kalın deri kuşak;İki taban arası, Y=0. Eller boş.;Kullanıcı onayladı • Ömer kontrolü bekleniyor
+C04;02;BRAV-456_C04_SluiceKey_45.png;Savak anahtarı;0,55;0,12;1,18;Dövme demir, eskitilmiş pirinç halka;Uzun ekseni yatay çevir. İki el göbek hizasında, pivot ellerin ortasında.;Kullanıcı onayladı • Ömer kontrolü bekleniyor

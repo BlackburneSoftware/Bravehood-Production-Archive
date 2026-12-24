@@ -1,0 +1,15 @@
+Create a single isolated 2048x2048 square Tripo input. Image 1 style only, image 2 approved design guide only. Never reproduce the sheet. Exactly ONE subject, ONE view only. Solid pure white #FFFFFF all around, no shadow even under boots or object. Fill 80% of canvas on longest axis. Extract ONLY the accessory from image 2, no wearer. Prioritize these dimensions over the sheet. Show front and right side at 45 degree yaw, camera 20 degrees above horizontal. 
+Single antique iron key standing VERTICAL, full length 1.18m, width 0.55m thickness 0.12m. Top is a very large OPEN octagonal brass ring with OUTER DIAMETER 46.6 percent of total length, white through hole. Straight square forged charcoal iron shaft beneath ring ending with a single stepped tooth extending to right. Total height only 2.15 times width. No other objects. Renaissance plague hospital c. 1500,
+a single isolated game asset in the style of the attached reference images, three-quarter view from 45 degrees,
+camera slightly above, long lens, centred, the whole object visible with margin, pure white background, no shadow,
+flat even neutral studio lighting, unlit glass and lanterns, stylised low-poly game model, chiselled faceted planes,
+chamfered edges, muted low-saturation hand-painted colours, tarnished brass accents
+
+Negative prompt:
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
+Avoid: text, letters, signage, logo, banner, person, hands, room, wall, floor, ground, cast shadow, fog, smoke, glow, bloom, light rays, coloured light, electric lamp, light bulb, rivets, steel plate, gears, pipes, gauge, rails, cropped, multiple objects, collage, wide angle, perspective distortion

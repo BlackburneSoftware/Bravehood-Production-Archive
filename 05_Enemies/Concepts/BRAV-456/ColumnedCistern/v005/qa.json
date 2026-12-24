@@ -1,0 +1,106 @@
+[
+  {
+    "file": "C01/Tripo/BRAV-456_C01_Body_45.png",
+    "source": [
+      1254,
+      1254
+    ],
+    "size": [
+      2048,
+      2048
+    ],
+    "whiteBorderMin": 200,
+    "decoded": true
+  },
+  {
+    "file": "C01/Tripo/BRAV-456_C01_Shield_45.png",
+    "source": [
+      1254,
+      1254
+    ],
+    "size": [
+      2048,
+      2048
+    ],
+    "whiteBorderMin": 200,
+    "decoded": true
+  },
+  {
+    "file": "C02/Tripo/BRAV-456_C02_Body_45.png",
+    "source": [
+      1254,
+      1254
+    ],
+    "size": [
+      2048,
+      2048
+    ],
+    "whiteBorderMin": 200,
+    "decoded": true
+  },
+  {
+    "file": "C02/Tripo/BRAV-456_C02_Visor_45.png",
+    "source": [
+      1254,
+      1254
+    ],
+    "size": [
+      2048,
+      2048
+    ],
+    "whiteBorderMin": 200,
+    "decoded": true
+  },
+  {
+    "file": "C03/Tripo/BRAV-456_C03_Body_45.png",
+    "source": [
+      1254,
+      1254
+    ],
+    "size": [
+      2048,
+      2048
+    ],
+    "whiteBorderMin": 200,
+    "decoded": true
+  },
+  {
+    "file": "C03/Tripo/BRAV-456_C03_Satchel_45.png",
+    "source": [
+      1254,
+      1254
+    ],
+    "size": [
+      2048,
+      2048
+    ],
+    "whiteBorderMin": 200,
+    "decoded": true
+  },
+  {
+    "file": "C04/Tripo/BRAV-456_C04_Body_45.png",
+    "source": [
+      1254,
+      1254
+    ],
+    "size": [
+      2048,
+      2048
+    ],
+    "whiteBorderMin": 200,
+    "decoded": true
+  },
+  {
+    "file": "C04/Tripo/BRAV-456_C04_SluiceKey_45.png",
+    "source": [
+      1254,
+      1254
+    ],
+    "size": [
+      2048,
+      2048
+    ],
+    "whiteBorderMin": 200,
+    "decoded": true
+  }
+]

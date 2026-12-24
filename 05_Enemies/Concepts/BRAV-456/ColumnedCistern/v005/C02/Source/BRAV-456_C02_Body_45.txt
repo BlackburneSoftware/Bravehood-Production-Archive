@@ -1,0 +1,17 @@
+Create a single isolated 2048x2048 square Tripo input. Image 1 style only, image 2 approved design guide only. Never reproduce the sheet. Exactly ONE subject, ONE view only. Solid pure white #FFFFFF all around, no shadow even under boots or object. Fill 80% of canvas on longest axis. Use only the man from second image. 
+1.74m lean older man, close fitted brown leather skullcap, tall raised slate charcoal linen collar, dark tunic with oxblood side inserts, brown belt, boots. Remove entire visor and temple hinges. Both eyes and brows exposed, bare unobstructed stern face, six heads tall, A pose,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+45° Tripo view, camera at chest height, near orthographic, rotate entire body including feet 45 degrees to camera, feet shoulder width, neutral standing symmetrical A pose, BOTH arms spread out diagonally downward 45 degrees, hands EMPTY fingers relaxed visible, white space between hands and hips, full body head to boots, pure white background, flat even
+neutral light
+
+Negative prompt:
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
+Avoid: text, letters, signage, logo, banner, held items, room, wall, floor, ground, cast shadow, fog, smoke, glow, bloom, light rays, coloured light, electric lamp, light bulb, rivets, steel plate, gears, pipes, gauge, rails, cropped, multiple objects, collage, wide angle, perspective distortion

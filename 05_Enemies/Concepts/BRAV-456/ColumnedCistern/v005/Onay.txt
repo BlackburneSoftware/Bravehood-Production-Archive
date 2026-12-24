@@ -1,0 +1,12 @@
+BRAV-456 • v005 | v004 görselleri değişmedi.
+Kullanıcı onayı ''onaylılar'' • Renk paftaları ve sekiz Tripo girdisi kullanıcı tarafından onaylandı.
+Mustafa adına ayrı kayıt girilmedi. Ömer'in ölçü, bağlantı ve dosya açma kontrolü bekleniyor. Jira teslimi yapılmadı.
+
+C01 · Beden · BRAV-456_C01_Body_45.png · Kullanıcı onayladı
+C01 · Kısa kalkan · BRAV-456_C01_Shield_45.png · Kullanıcı onayladı
+C02 · Beden · BRAV-456_C02_Body_45.png · Kullanıcı onayladı
+C02 · Vizör · BRAV-456_C02_Visor_45.png · Kullanıcı onayladı
+C03 · Beden · BRAV-456_C03_Body_45.png · Kullanıcı onayladı
+C03 · Çanta · BRAV-456_C03_Satchel_45.png · Kullanıcı onayladı
+C04 · Beden · BRAV-456_C04_Body_45.png · Kullanıcı onayladı
+C04 · Savak anahtarı · BRAV-456_C04_SluiceKey_45.png · Kullanıcı onayladı
