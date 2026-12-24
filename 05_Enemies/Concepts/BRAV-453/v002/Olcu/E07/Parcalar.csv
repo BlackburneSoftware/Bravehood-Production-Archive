@@ -1,0 +1,4 @@
+﻿No;Parça;En × derinlik × boy (m);Bağlantı P;Pivot X / Y / Z (m) P;Malzeme P;Planlanan dosya;Merkez X / Z / taban Y (m) P
+1;Gövde;P 0,95 × 0,65 × 2,1;Ayak düzlemi;0 / 0 / 0;Bordo yün, deri;E07_Body_45_v001.png;0 / 0 / 0
+2;Çerçeve kalkanı;P 0,8 × 0,16 × 1,2;Sol el, arka orta;0,46 / 0,78 / 0,36;Ahşap, yaldız;E07_Shield_45_v001.png;0,46 / 0,44 / 0,18
+3;Kısa topuz;P 0,22 × 0,22 × 0,85;Sağ el, sap;−0,61 / 0,86 / 0,18;Demir, ahşap;E07_Mace_45_v001.png;-0,61 / 0,18 / 0,17

@@ -1,0 +1,17 @@
+Gilded Custodian 2.10 m older guard 7 heads, massive square shoulders deep barrel torso heavy calves tired human face receding hair, oxblood tunic square knee hem and wide brown sash, matching the colored reference, preserve the selected body proportions,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+character turnaround and action study, pure white background, flat even
+neutral light
+
+Wide landscape technical design sheet. Same single character repeated six times, 3 columns by 2 rows, equal figure size, all completely visible with broad low rectangular brass edged shield in left hand and short iron mace hanging in visible right hand. Top row precise FRONT, BACK, SIDE in neutral equipped stance. Bottom row 45 degree neutral equipped, dynamic attack wind-up, low recovery following attack. No lettering. Intentional repeated views override multiple characters restriction. Use the last body reference to keep the face, clothing and colours consistent.
+Negative prompt:
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
+Avoid: text, letters, signage, logo, banner, room, wall, floor, ground, cast shadow, fog, smoke, glow, bloom, light rays, coloured light, electric lamp, light bulb, rivets, steel plate, gears, pipes, gauge, rails, cropped, multiple objects, collage, wide angle, perspective distortion

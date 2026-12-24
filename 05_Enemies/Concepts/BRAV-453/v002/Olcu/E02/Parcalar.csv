@@ -1,0 +1,4 @@
+﻿No;Parça;En × derinlik × boy (m);Bağlantı P;Pivot X / Y / Z (m) P;Malzeme P;Planlanan dosya;Merkez X / Z / taban Y (m) P
+1;Gövde;P 0,5 × 0,4 × 1,8;Ayak düzlemi;0 / 0 / 0;Mat yün, deri;E02_Body_45_v001.png;0 / 0 / 0
+2;Düello kılıcı;P 0,1 × 0,08 × 1,15;Sağ el, kabza;−0,38 / 1,04 / 0,23;Çelik, deri;E02_Sword_45_v001.png;-0,38 / 0,23 / 0,06
+3;Kısa örtü;P Çıkıntı ≤ 0,35;Ense dikişi;Ömer ile ölçülecek;İnce keten;Blender;Açık

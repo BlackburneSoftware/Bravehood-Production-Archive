@@ -1,0 +1,17 @@
+Gallery Attendant 1.75 m adult former steward 7.5 heads tall, broad square shoulder charcoal tabard over umber sleeves, cream worn cuffs brown belt leather shoes, dark curly sculpted hair and bare human hands, matching the colored reference, preserve the selected body proportions,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+single chest-height 45 degree three-quarter near orthographic full body view, pure white background, flat even
+neutral light
+
+Portrait. One adult only. Strip away ALL handheld equipment and loose accessories. NO broken dark wood rectangular picture frame on left shoulder, right hand holds long plain wooden rod downward. NO props at all. Neutral symmetric rigging A pose, both arms straight 45 degrees down and out separated from torso, BOTH BARE HANDS EMPTY relaxed fingers visible, feet shoulder width apart. Rotate entire body and feet 45 degrees from camera, nose points image right. Center with 10% top/bottom air. No ground or shadow, #FFFFFF.
+Negative prompt:
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
+Avoid: text, letters, signage, logo, banner, room, wall, floor, ground, cast shadow, fog, smoke, glow, bloom, light rays, coloured light, electric lamp, light bulb, rivets, steel plate, gears, pipes, gauge, rails, cropped, multiple objects, collage, wide angle, perspective distortion

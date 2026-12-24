@@ -1,0 +1,124 @@
+{
+  "source": "BRAV-201 attachment 12230",
+  "sha256": "c802d6111d7412dadcc39095e64ea25e940105057d72615f89cbbddff9615e8e",
+  "rigWorldMatrix": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "axes": "Blender world XYZ, Z up; unscaled source",
+  "bodyBox": {
+    "min": [
+      -0.26502,
+      -0.09893,
+      -0.0
+    ],
+    "max": [
+      0.26502,
+      0.09893,
+      1.0
+    ],
+    "widthDepthHeight": [
+      0.53004,
+      0.19785,
+      1.0
+    ]
+  },
+  "proxyNeutralBox": {
+    "min": [
+      -0.27667,
+      -0.09893,
+      -0.0
+    ],
+    "max": [
+      0.74,
+      0.09893,
+      1.565
+    ],
+    "widthDepthHeight": [
+      1.01667,
+      0.19785,
+      1.565
+    ]
+  },
+  "playerReferenceM": 1.59,
+  "framePivotWorld": [
+    0.415,
+    0.01,
+    0.765
+  ],
+  "framePivotInLClavicle": [
+    -0.01148,
+    0.39315,
+    -0.04094
+  ],
+  "rodPivotWorld": [
+    -0.22667,
+    -0.03393,
+    0.43256
+  ],
+  "rodPivotInRHand": [
+    -0.0,
+    0.04281,
+    -0.0
+  ],
+  "frameShoulderBoneContactWorld": [
+    0.14,
+    0.01,
+    0.765
+  ],
+  "supportHandWorld": [
+    0.245,
+    0.01,
+    0.79
+  ],
+  "frameSupportTargetWorld": [
+    0.245,
+    0.01,
+    0.79
+  ],
+  "supportHandGapM": 0.0,
+  "tests": {
+    "F1 Open90 width fixture": {
+      "samples": 181,
+      "minConservativeSideMarginM": 1.2767,
+      "minTopMarginM": null,
+      "cameraViewportOverflowSamples": 0,
+      "maxFloorPenetrationM": 0.0
+    },
+    "F2 contract fixture": {
+      "samples": 181,
+      "minConservativeSideMarginM": 1.2567,
+      "minTopMarginM": 2.435,
+      "cameraViewportOverflowSamples": 0,
+      "maxFloorPenetrationM": 0.0
+    }
+  },
+  "limitations": [
+    "Knight source meshes, no Gallery Attendant body mesh",
+    "Bone proxies; no skin contact or IK validation",
+    "Synthetic apertures and camera, no Unity or collision test",
+    "Mock rod swing only, no animation clip or root motion from game"
+  ]
+}

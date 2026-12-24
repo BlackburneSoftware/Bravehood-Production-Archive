@@ -1,0 +1,88 @@
+{
+  "issue": "BRAV-453",
+  "version": "v002",
+  "date": "2026-12-24",
+  "source": "Kullanıcı onayı, bu sohbet",
+  "statement": "onaylılar",
+  "scope": "Dört karakterin görsel paftaları ve orijinal 10 PNG girdisi. Önceki bekleyen kullanıcı onayı bilgisini günceller.",
+  "archives": {
+    "BRAV-453-Devir-v002.zip": {
+      "sha256": "4e32f59d92a70526ed2439779b209533d8dd19b75e122ca0618535fd0dcee69e",
+      "files": 69
+    },
+    "BRAV-453-PNG-v002.zip": {
+      "sha256": "d51ed114767943380849d4eb6c5a790b66073d022c1cef8e2102d9d4bd677e0f",
+      "files": 16
+    }
+  },
+  "review_pdf_sha256": "32e6a77abf9a5548f59fa8635350a44649bab2e149954206d1a62747a54b2cd8",
+  "characters": {
+    "E01": {
+      "pages": [
+        1,
+        2
+      ],
+      "reviewApprovedByUser": true,
+      "inputsApprovedByUser": true,
+      "png_sha256": {
+        "E01/Tripo/E01_Body_45_v001.png": "51d0a2b86f131e78262fb849811a91e2e020f970bd05b7971c03452bd8cfae27",
+        "E01/Tripo/E01_Frame_45_v001.png": "a309235635ea50867f7ef03a61dac297fa41e403d10770d9565db1ac0e23f8e4",
+        "E01/Tripo/E01_Rod_45_v001.png": "30af69eeccfb6039111dce16792430f35706a25a7af5ca9731a6bf24c9f20d1f"
+      },
+      "review_sha256": {
+        "E01/Inceleme/E01_Review_v001.png": "d625fcff0cc7200006544aac74bf4ddaa6c7bc35a216e7efaac927e67a151c65",
+        "E01/Inceleme/E01_Scene_v001.png": "8f808af14e1fd61e748a468190fe20fc65612ede186703e03a91ceed3f735b71"
+      }
+    },
+    "E02": {
+      "pages": [
+        3,
+        4
+      ],
+      "reviewApprovedByUser": true,
+      "inputsApprovedByUser": true,
+      "png_sha256": {
+        "E02/Tripo/E02_Body_45_v001.png": "cfb93b5ef878110e01c304821f2da30c9dd35a6d2926dd880bcee6ab50ac5adc",
+        "E02/Tripo/E02_Sword_45_v001.png": "3945332e050eda83fec47c52eed32b1bf68f53d25432bbc61627efe7a7900741"
+      },
+      "review_sha256": {
+        "E02/Inceleme/E02_Review_v001.png": "da187d69f0d70099167de602b5639088a8f327728234fe2774244a2fcc8619c2",
+        "E02/Inceleme/E02_Scene_v001.png": "3a6bc3834a4ef30914e86e2245330fe46693dbc8a0eefd5778edcc4bdc92ee2f"
+      }
+    },
+    "E03": {
+      "pages": [
+        5,
+        6
+      ],
+      "reviewApprovedByUser": true,
+      "inputsApprovedByUser": true,
+      "png_sha256": {
+        "E03/Tripo/E03_Body_45_v001.png": "8170840b9853798641f94803f49243df4e58f177d056ce6b6d122dfbce638d15",
+        "E03/Tripo/E03_Mirror_45_v001.png": "597c4ac51925ce106545d13fd05adaaf59c14423ccb6bc1b390e70f214ee4ef5"
+      },
+      "review_sha256": {
+        "E03/Inceleme/E03_Review_v001.png": "a4265daf035d357b9d3c878a41f58d44e36923fd01e3d8b63c2307004b833a0d",
+        "E03/Inceleme/E03_Scene_v001.png": "cd09a653162efadbd6c6a5f9a3e1ae7b9dab12aaed578cf6807da054e571105a"
+      }
+    },
+    "E07": {
+      "pages": [
+        7,
+        8
+      ],
+      "reviewApprovedByUser": true,
+      "inputsApprovedByUser": true,
+      "png_sha256": {
+        "E07/Tripo/E07_Body_45_v001.png": "f0d3c92f6ac607bf2c44010e8b65d8dfe7a0df81cffa549d1f02e55e95e5dd44",
+        "E07/Tripo/E07_Mace_45_v001.png": "2234b4d9808a611e923f991beecabda980e7ba1518c4d3cde508a2b82711b546",
+        "E07/Tripo/E07_Shield_45_v001.png": "f95146ac63172f08ca999eabfffca3d0c66abc75647d059910242407ed214b62"
+      },
+      "review_sha256": {
+        "E07/Inceleme/E07_Review_v001.png": "b69a73641087f39abaf3576cc98bb00b0036e201cf231057294b3edde48d85dd",
+        "E07/Inceleme/E07_Scene_v001.png": "9a893d5fc6e6e23b25b87695f6caba45eb10962f4454091744ea3bae58d17b71"
+      }
+    }
+  },
+  "notes": "Zemin, kadraj ve oran sapmaları OKU.md ve QA.csv içinde korunmuştur. Teknik kabul, harici kimlik teyidi, Jira teslimi ve ücretli üretim izni bu kaydın dışında."
+}

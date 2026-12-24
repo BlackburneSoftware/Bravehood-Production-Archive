@@ -1,0 +1,4 @@
+﻿No;Parça;En × derinlik × boy (m);Bağlantı P;Pivot X / Y / Z (m) P;Malzeme P;Dosya veya yöntem;Merkez X / Z / taban Y (m) P
+1;Gövde;P 0,7 × 0,45 × 1,75;Ayak düzlemi;0 / 0 / 0;Koyu keten, deri;E01_Body_45_v001.png;0 / 0 / 0
+2;Kırık çerçeve;P 0,65 × 0,12 × 0,8;Alt ray merkezi;0,525 / 1,40 / 0,12;Ahşap, mat pirinç;E01_Frame_45_v001.png;0,525 / 0,12 / 1,4
+3;Çubuk;P 0,1 × 0,1 × 1,1;Sağ avuç;−0,45 / 0,85 / 0,20;Koyu ahşap;E01_Rod_45_v001.png;-0,45 / 0,2 / 0,05

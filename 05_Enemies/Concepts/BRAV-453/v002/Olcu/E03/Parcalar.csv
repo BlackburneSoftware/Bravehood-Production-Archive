@@ -1,0 +1,3 @@
+﻿No;Parça;En × derinlik × boy (m);Bağlantı P;Pivot X / Y / Z (m) P;Malzeme P;Planlanan dosya;Merkez X / Z / taban Y (m) P
+1;Gövde;P 0,6 × 0,45 × 1,75;Ayak düzlemi;0 / 0 / 0;Keten, deri önlük;E03_Body_45_v001.png;0 / 0 / 0
+2;Ayna levhası;P 0,4 × 0,1 × 0,9;Sol el, iç kenar;0,25 / 1,05 / 0,30;Mat cam, metal;E03_Mirror_45_v001.png;0,45 / 0,3 / 0,6

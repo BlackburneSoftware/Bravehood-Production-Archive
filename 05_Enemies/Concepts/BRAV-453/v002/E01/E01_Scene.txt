@@ -1,0 +1,12 @@
+Gallery Attendant 1.75 m adult former steward 7.5 heads tall, broad square shoulder charcoal tabard over umber sleeves, cream worn cuffs brown belt leather shoes, dark curly sculpted hair and bare human hands, broken dark wood rectangular picture frame on left shoulder, right hand holds long plain wooden rod downward, keep the exact silhouette in image 3,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+in-room approval sheet with two separate panoramic horizontal views stacked vertically in a single wide landscape canvas. Interior of Gallery Halls, understated pale grey chiselled stone Renaissance gallery with tall arches and spaced framed paintings, cool teal shadows, tarnished brass, muted warm daylight. No lettering. TOP HALF: at standing human eye level show two complete figures standing side by side exactly on the same floor line equally distant from the viewer, the equipped character in image 3 and the shorter 1.59 m green tunic Knight from image 2 as height reference. Their respective height ratio is 1.10 plus raised frame. BOTTOM HALF: pull camera back twenty metres. Wide view down the same long stone gallery with both figures tiny, occupying only 12 percent of the lower panel height, clearly distinct silhouettes standing together at the far end. Exactly two characters in each view, this overrides negative multiple characters. No diagram, labels, borders or numerals. Negative prompt: 
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
