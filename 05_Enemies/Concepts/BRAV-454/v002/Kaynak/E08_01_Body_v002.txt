@@ -1,0 +1,11 @@
+Edit reference 1. Keep exact character design, materials and colours. Other boards STYLE ONLY. former sculptor 2.20m tall 7.5 heads broad muscular, charcoal asymmetric oxblood edged long tabard, brown belt, trousers, boots. Keep human chin, slim sleeved left arm with beige cuff. For modular base remove stone shoulder and forearm entirely, reveal powerful bare HUMAN right arm and hand beneath, continuous elbow. Facing right. former sculptor 2.20m tall 7.5 heads broad muscular, charcoal asymmetric oxblood edged long tabard, brown belt, trousers, boots. Keep human chin, slim sleeved left arm with beige cuff. For modular base remove stone shoulder and forearm entirely, reveal powerful bare HUMAN right arm and hand beneath, continuous elbow. Facing right.,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+Single full length neutral A pose, empty hands separated from hips, feet apart, chest level near orthographic 45 degree three quarter view, pure white background, flat even
+neutral light White #FFFFFF entire background, zero shadows, 10 percent clear margin. One subject only. No typography. Negative prompt: photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage

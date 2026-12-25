@@ -1,0 +1,4 @@
+2026-12-24 · BRAV-454 v001 · Kullanıcı: «onaylı devam» · Pafta ve görsel üretim izni. Teknik ölçü ve nihai görsel onayları açık.
+2026-12-24 · BRAV-454 v002 · Kullanıcı «onaylılar»
+E04 Fresco Bound, E05 Varnish Bearer ve E08 The Unfinished için üç inceleme paftası ve dokuz Tripo PNG’si görsel olarak onaylandı. Dosyalar onaylar.csv içinde listelenmiştir.
+Onayı veren kişinin adı belirtilmedi. Ömer’in ölçü ve dosya kontrolü ile oyun içi doğrulama açık.
