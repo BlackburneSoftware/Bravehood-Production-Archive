@@ -1,0 +1,36 @@
+Single clean full length character BODY only, portrait 2:3. Repose the exact same character in reference 2. Remove all hand-held equipment completely. No rod, curtain, shield, weapon, ring or ritual focus. Both arms straight outward and down at 45 degrees, both open hands relaxed, fingers visible, feet parallel shoulder-width apart. Stand straight in symmetrical neutral A pose. Rotate entire body and face 45 degrees toward viewer left. The hanging pale rectangular fabric veil will be modelled separately in Blender. Remove that cloth panel for this base body only. Keep the flat cap with its brass band, show a simple plain fitted dark charcoal fabric underhood completely concealing the head and face under the cap. No visible eyes or facial details. First image is the style guide only. Second is the approved design. Single view only. Solid RGB 255,255,255 white canvas everywhere outside object, no gradient or contact shadow, fill 80% of longest dimension with object. 
+
+Veiled Oracle, tall slender upright adult seer 2.30m, eight heads, dark forest green robe, vertical oxblood inset panel and sleeve lining, wide bell sleeves, narrow brass belt, black shoes, flat cap with bronze band and fitted dark blank fabric underhood, tall columnar figure, face fully concealed by fitted dark underhood,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+45 degree three-quarter Tripo view, chest-height camera, long lens nearly orthographic, neutral A pose empty hands, pure white background, flat even
+neutral light
+
+Negative prompt: 
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
+Avoid: text, letters, signage, logo, banner, person, hands, room, wall, floor, ground, cast shadow, fog, smoke, glow, bloom, light rays, coloured light, electric lamp, light bulb, rivets, steel plate, gears, pipes, gauge, rails, cropped, multiple objects, collage, wide angle, perspective distortion. Person and hands in avoid list means additional people and detached hands. Include both hands on the character.
+Edit the SECOND image, preserve exact single character, outfit and A pose. MOVE THE CAMERA around to a much more SIDE-ON THREE-QUARTER VIEW. Show the side of the torso and one shoulder substantially nearer, far arm foreshortened, both toes pointing diagonally toward screen left, same angle as the Knight at left in the first reference. Belt buckle off centre to left. NOT FRONT VIEW. Zoom out a bit, leave wide even pure white #ffffff blank margins above head and below feet (10 percent each). Single clean full length character BODY only, portrait 2:3. Repose the exact same character in reference 2. Remove all hand-held equipment completely. No rod, curtain, shield, weapon, ring or ritual focus. Both arms straight outward and down at 45 degrees, both open hands relaxed, fingers visible, feet parallel shoulder-width apart. Stand straight in symmetrical neutral A pose. Rotate entire body and face 45 degrees toward viewer left. The hanging pale rectangular fabric veil will be modelled separately in Blender. Remove that cloth panel for this base body only. Keep the flat cap with its brass band, show a simple plain fitted dark charcoal fabric underhood completely concealing the head and face under the cap. No visible eyes or facial details. First image is the style guide only. Second is the approved design. Single view only. Solid RGB 255,255,255 white canvas everywhere outside object, no gradient or contact shadow, fill 80% of longest dimension with object. 
+
+Veiled Oracle, tall slender upright adult seer 2.30m, eight heads, dark forest green robe, vertical oxblood inset panel and sleeve lining, wide bell sleeves, narrow brass belt, black shoes, flat cap with bronze band and fitted dark blank fabric underhood, tall columnar figure, face fully concealed by fitted dark underhood,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+45 degree three-quarter Tripo view, chest-height camera, long lens nearly orthographic, neutral A pose empty hands, pure white background, flat even
+neutral light
+
+Negative prompt: 
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
+Avoid: text, letters, signage, logo, banner, person, hands, room, wall, floor, ground, cast shadow, fog, smoke, glow, bloom, light rays, coloured light, electric lamp, light bulb, rivets, steel plate, gears, pipes, gauge, rails, cropped, multiple objects, collage, wide angle, perspective distortion. Person and hands in avoid list means additional people and detached hands. Include both hands on the character.

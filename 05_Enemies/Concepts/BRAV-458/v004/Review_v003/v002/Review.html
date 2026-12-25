@@ -1,0 +1,20 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>BRAV-458 · Siluet seçimi</title>
+<style>body{max-width:940px;margin:auto;padding:4%;font:16px/1.5 system-ui;background:#eeeee8;color:#183833}h1,h2{font-family:Georgia;margin-bottom:0}section{background:white;margin:24px 0;padding:3%;break-inside:avoid}img{width:100%;display:block}nav{display:flex;text-align:center}nav span{flex:1}a,b{color:#855029}label{display:inline-block;margin:12px 20px 0 0}select,output{font:inherit;padding:5px}output{display:block;position:sticky;bottom:0;background:#183833;color:white;padding:12px}</style>
+BRAV-458　 /　 VEILED COURT　 /　 v002
+<h1>Son muhafızlar ve Oracle</h1>
+<p>24.12.2026 · Kullanıcı “onaylı devam” diyerek v001 üzerinden görsel çalışmaya izin verdi. Aşağıdaki seçenekler soldan sağa A, B, C. Seçimleri yapıp alttaki satırı sohbete gönder. Seçimler yerel ve geçici.</p>
+<a href="v001/Review.html">Önceki ölçü paftası</a> · <a href="v001/Parts.csv">Parça planı</a> · <a href="BOARD_Character.png">Karakter panosu</a>
+<div id="cards"></div>
+<p>İnceleme kapsamı dış hat, duruş ve eşya ayrımı. Görseller ortak ölçekte değil. Renk, yüz, kavrama yönü, 20 m okunurluğu ve gerçek geçiş payları sonraki aşamada kontrol edilecek. Oracle’ın hareket sınırı açık. Mustafa ve Ömer adına ayrı bir onay kaydedilmedi.</p>
+<output id="result"></output>
+<script>
+const cards=document.querySelector('#cards')
+for(const [id,name,options,note,fields] of [
+['C08','Perde taşıyıcısı','Uzun adım|Dik duruş|Eğik sırt','A’da çubuk uçları ve perde, gövdenin önünde açıkça seçiliyor. B’de kavrama ile kol arasındaki bağlantı düzeltilmeli.',['C08']],
+['C09','Yemin bekçisi','Dik nöbet|Geniş savunma|Alçak taşıma','B’nin geniş duruşu elit rolünü belirginleştiriyor. Kalkan büyük görünüyor. Renkli çalışmada 0,68 × 0,90 m ön yüz oranını ve bedenle ölçeğini kontrol et.',['C09']],
+['C10','Oracle','Dik örtü · sekizgen|Üçgen örtü · eşkenar dörtgen|Geniş örtü · halka','A’nın sütun biçimli gövdesi ve dik örtüsü, B’nin köşeli odağıyla birlikte güçlü bir seçenek. Örtü seçimi beden ve duruşu da belirler.',['C10 beden ve örtü','C10 odak']]
+])cards.innerHTML+='<section><h2>'+id+'　'+name+'</h2><img src="'+id+'/v002/Silhouettes.png" alt="'+name+'"><nav>'+options.split('|').map((s,i)=>'<span><b>'+'ABC'[i]+'</b> '+s+'</span>').join('')+'</nav><p>'+note+'</p>'+fields.map(f=>'<label>'+f+' <select name="'+f+'"><option>—</option><option>A</option><option>B</option><option>C</option></select></label>').join('')+'</section>'
+function update(){document.querySelector('output').textContent=Array.from(document.querySelectorAll('select'),s=>s.name+' '+s.value).join(' / ')}
+document.onchange=update
+update()
+</script></html>

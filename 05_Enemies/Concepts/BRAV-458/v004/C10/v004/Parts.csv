@@ -1,0 +1,4 @@
+﻿Kod;No;Dosya veya yöntem;Parça;En × derinlik × yükseklik P (m);Taşıma merkezi XYZ P;Bağlantı ve pivot P;Malzeme;Durum
+C10;1;BRAV-458_C10Oracle_45.png;Gövde;0,96 × 0,72 × 2,30;0,00 / 1,15 / 0,00;Taban merkezi;Mat yün, keten;Kullanıcı onayladı
+C10;2;BRAV-458_C10Focus_45.png;Tören odağı;0,38 × 0,38 × 0,48;0,51 / 1,40 / 0,57;Sağ avuç · alt orta;Mat bronz;Kullanıcı onayladı / derinlik teknik teyit bekliyor
+C10;3;Blender;Yüz örtüsü;0,34 × 0,08 × 0,56;0,00 / 1,96 / 0,40;Baş bandı · üst orta;İnce keten;Blender ayrıntısı

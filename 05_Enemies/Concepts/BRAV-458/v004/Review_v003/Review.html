@@ -1,0 +1,49 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>BRAV-458 • Veiled Court</title>
+<style>
+body{margin:auto;max-width:1120px;padding:4%;font:16px/1.6 system-ui;color:#183b36;background:#e9e9e1}h1,h2{font-family:Georgia;line-height:1.1}h1{font-size:42px}section{background:white;margin:24px 0;padding:3%;break-inside:avoid}a{color:#8a4b29}img{display:block;width:100%}button,select{background:#20423f;color:white;padding:9px;border:0;border-radius:4px;font:inherit;margin:4px}small{letter-spacing:2px}#scene{position:relative;aspect-ratio:16/9;overflow:hidden;background:linear-gradient(#dbe1dd 50%,#cac3b7 50%);margin:12px 0}figure{margin:0;position:absolute;overflow:hidden;mix-blend-mode:multiply}figure img{position:absolute;max-width:none}#arch{position:absolute;border:2px solid #877b67;border-bottom:0;border-radius:50% 50% 0 0 / 41% 41% 0 0}summary{cursor:pointer}nav{display:flex;justify-content:space-around;font-size:14px}p{max-width:92ch}
+</style>
+<small>BRAV-458　 /　 D3 F3　 /　 v003</small><h1>Veiled Court</h1>
+<p>Kullanıcının onayladığı siluetler C08 A, C09 B ve C10 A beden ve örtü + B odak. Renkli görünümler ve hareketler inceleme aşamasında. Bu pozlar oynanış kuralı belirlemez.</p>
+<a href="v002/Review.html">Siluetler</a>　<a href="v002/v001/Review.html">İlk ölçüler</a>　<a href="v002/v001/Parts.csv">Parça ve pivot planı</a>
+<section><h2>Knight ile aynı ölçekte</h2>
+<select id="role"><option>C08 · Yaklaşım</option><option>C09 · Ön oda</option><option>C10 · Açık avlu</option></select>
+<button onclick="show(4)">4 m</button><button onclick="show(20)">20 m</button>
+<label><input id="gray" type="checkbox"> Gri tonlar</label>
+<div id="scene"><div id="arch"></div><figure><img src="Knight.png"></figure><figure><img id="target"></figure></div>
+<b id="caption"></b>
+<p>Solda Knight 1,59 m. Göz yüksekliği 1,48 m ve dikey görüş açısı 60° varsayıldı. Ön görünüşler önerilen tam boya göre hizalandı. Eğilme ve çömelme gerçek boyu değiştirebilir. Kemer çizgisi 3,20 × 3,90 m geçidi aynı mesafede temsil eder. Açık avluda kemer yok.</p>
+<p>Bu şema mesafenin okunurluğa etkisini gösterir. Gerçek F3 ışığı, duvarlar ve görüş engelleri için sahne kontrolü açık.</p></section>
+<div id="sheets"></div>
+<details><summary>Karakter stil panosu</summary><img src="v002/BOARD_Character.png"></details>
+<p>İnceleme sonrası ayrı A pozu gövdeleri ve bağımsız ekipman PNG’leri hazırlanacak. İnce perde ve yüz örtüsü Blender için ayrıldı. Oracle’ın hareket sınırı, odak derinliği ve Ömer’in bağlantı kontrolü açık. Önceki sürümlerin onay satırları tarihsel kayıttır.</p>
+<script>
+const list=[
+['C08','Perde taşıyıcısı',1.76,138,785,433,230,'Sağ elde kısa ahşap çubuk. Perde omuz hizasından yere yaklaşır. Yan görünüşte kumaş kameraya dönük kaldığı için derinliği ölçü planından alın.'],
+['C09','Yemin bekçisi',2.04,191,748,485,242,'Sol önkolda kesik köşeli kalkan. Hazırlıkta çene hizasında, toparlanırken dışa açılıyor. Çömelmiş duruştan tam boy ölçülmemeli.'],
+['C10','Oracle',2.30,53,835,458,247,'Dik örtü ve sağ elde içi boş baklava biçimli odak. Hazırlıkta başın üstüne kalkıyor. Toparlanırken serbest el örtüye gidiyor.']]
+const get=id=>document.getElementById(id)
+for(const [id,name,,,,,,note] of list){
+const path=id+'/v003/'
+get('sheets').innerHTML+='<section><small>'+id+'　/　'+(id==='C09'?'B':id==='C08'?'A':'A + B')+'</small><h2>'+name+'</h2><a href="'+path+'Rev.png"><img alt="'+name+'" src="'+path+'Rev.png"></a><nav><span>Ön</span><span>Arka</span><span>Yan</span><span>Üç çeyrek</span></nav><p>'+note+'</p><a href="'+path+'Pose.png"><img alt="Hareket önerileri" src="'+path+'Pose.png"></a><nav><span>Saldırı hazırlığı</span><span>Toparlanma</span></nav></section>'
+}
+let distance=4
+function show(d){
+distance=d
+const [id,name,h,top,end,w,c]=list[get('role').selectedIndex],f=50/Math.tan(Math.PI/6)/d,base=50+1.48*f
+get('target').src=id+'/v003/Rev.png'
+function place(el,x,y,width,height){el.style.cssText='left:'+x*9/16+'%;top:'+y+'%;width:'+width*9/16+'%;height:'+height+'%'}
+function model(i,height,t,b,width,center,iw){
+const el=document.querySelectorAll('figure')[i],s=f*height/(b-t)
+place(el,800/9+(i?1:-1)*.68*f-center*s,base-height*f,width*s,height*f)
+el.firstChild.style.cssText='width:'+100*iw/width+'%;top:'+(-100*t/(b-t))+'%'
+}
+model(0,1.59,86,938,1024,512,1024)
+model(1,h,top,end,w,c,1774)
+place(get('arch'),800/9-1.6*f,base-3.9*f,3.2*f,3.9*f)
+get('arch').hidden=id==='C10'
+get('caption').textContent=d+' m　 /　 '+name+' · '+h.toFixed(2).replace('.',',')+' m　 /　 1080p’de yaklaşık '+Math.round(10.8*f*h)+' piksel'
+}
+get('role').onchange=()=>show(distance)
+get('gray').onchange=()=>get('scene').style.filter=get('gray').checked?'grayscale(1)':'none'
+show(4)
+</script></html>

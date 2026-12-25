@@ -1,0 +1,19 @@
+Third reference is the definitive model. Make a two-pose action study, landscape. Match its outfit, face, exact prop, colors and faceted rendering. Two FULL LENGTH separate renders, both three-quarter facing camera, feet visible. On left attack anticipation, on right recovery. Left pose deep coiled crouch shield pulled tight up to chin on screen RIGHT, right fist drawn back. Right pose after shield shove, weight on forward foot, shield low and tilted outward on screen RIGHT, head bowed. No opponent, no magic, no text, white. Reference 2 only for identity, change poses as above. 
+ONLY the stocky central silhouette B, braced wide with knees flexed. First reference is the mandatory game style board. Second reference is for silhouette selection only. Full colour chunky low polygon 3D mesh game renders. No black silhouettes.
+
+Oath keeper, massive broad elite adult human guard 2.04m tall, 7 heads, plain dark iron kettle helm with chin strap, two heavy angular iron pauldrons, dark muted teal wool thigh length coat with subdued ochre trim, plain leather belt, charcoal hose, heavy leather boots, left forearm carrying one plain wide upright clipped corner octagonal shield with oxblood painted timber face and simple tarnished bronze rim, inner leather straps, strong low wide stance, shield in front on his anatomical LEFT (viewer right in front view), shield height just 44% of standing height, width 76% of shield height, right fist empty,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+full colour approval sheet, pure white background, flat even
+neutral light
+
+Negative prompt: 
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
+Show only the requested views of the same single design. No additional figures.
