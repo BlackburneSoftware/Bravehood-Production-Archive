@@ -1,0 +1,18 @@
+Single landscape in-engine eye-level approval scene in Floor 2 Alchemical Theatre Renaissance hospital reactor wing. Two full body figures standing near center with ample separation, side by side same distance same floor line, facing us. Left the helmetless green Knight exactly as left of first reference height 1.59m, right the exact B apron worker from third reference height 1.78m visibly 12 percent taller, with right elbow out and his jar hanging clear. Both occupy about 70% frame height. Exact second reference architecture, grey chamfered stone arches, broad stone flagstones, muted teal glass alchemical vats on bronze bases to sides with clay vessels and a wooden bench, soft warm lantern illumination, lighter unobstructed wall behind figures, stylized flat-shaded game environment. No UI. Override white studio background with this interior, negative per individual. 
+Alchemical Orderly, adult human worker, 7 heads tall, heavy closed linen apron and single leather bracer, side carried sample jar,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+character design review, pure white background, flat even
+neutral light
+
+Negative prompt per individual variant:
+
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
+

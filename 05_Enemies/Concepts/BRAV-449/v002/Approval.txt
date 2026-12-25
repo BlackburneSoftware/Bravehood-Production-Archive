@@ -1,0 +1,9 @@
+BRAV-449 · Alchemical Orderly · B · v002
+24.12.2026 · Kullanıcı v001 tasarımını ve görsel üretimi onayladı. B seçildi. Dört görünüş, pozlar ve üç parçalı ayrım onaylandı.
+24.12.2026 · Kullanıcı üç nihai Tripo PNG’sini onayladı.
+Dosyalar ve SHA-256 değerleri
+01  BRAV-449_Body_45.png  E15178107DAF3BCFC6C6239F307FAC1A3034F33452B84C2A36205D313F0D0937
+02  BRAV-449_SampleVessel_45.png  CC88955ACA8E52BA9D94085AD901DE0697A3CCE63CD5D3816192B2D6845EC413
+03  BRAV-449_ForearmGuard_45.png  88AB42AAB26361B810904828BEFDB5029F84A2B2AB14B2E4D2F0021517925DE5
+
+Ömer’in dosyaları açıp eksiksiz olduklarını doğrulaması bekleniyor.
