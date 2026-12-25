@@ -1,0 +1,72 @@
+A / BC.png + BOARD_Character.png
+STRICT SINGLE character isolated full body. Square 2048x2048 PNG, solid pure white #FFFFFF including all edges, NO shadows or ground, full hair to toes with about 10 percent vertical margin top and bottom. Camera exactly chest height, orthographic, at 45 degrees showing the front and anatomical left side (nose points toward viewer left so the loose fold on his left hip is visible on image right). Upright neutral symmetrical A-pose arms straight down and angled 30 degrees out with visible air between hands and hips, relaxed empty hands with fingers naturally together pointing down, feet shoulder width flat, knees straight, head aligned to chest. No crouching. NO other views or graphics. Avoid surrounding objects and extra people or disembodied hands: text, letters, signage, logo, banner, person, hands, room, wall, floor, ground, cast shadow,
+fog, smoke, glow, bloom, light rays, coloured light, electric lamp, light bulb, rivets, steel plate, gears, pipes,
+gauge, rails, cropped, multiple objects, collage, wide angle, perspective distortion
+Repose the approved first image's exact character. Preserve facial identity, hair, build, garment pattern, muted palette and low-poly surfaces precisely. The second reference guides ONLY polygon treatment, never copy its costume. No added equipment or accessories. 
+The Shrouded, a wiry strong adult male former hospital patient, 1.68m about seven heads tall, compact athletic torso, angular gaunt pale olive human face and cropped dark hair, barefoot with visible toes and bare shins, unarmed with empty open hands. A SINGLE heavy dull warm grey ivory linen burial sheet wraps diagonally several times tightly across both shoulders chest waist and pelvis to above the knees, covering his torso fully. A narrow faded sage woven hem follows the cloth edge. The unique silhouette is the loose asymmetrical overlapping corner of that same wrap on his left rear hip,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+the 45° Tripo view, pure white background, flat even
+neutral light
+Priority correction: the loose corner is a soft broad triangular drape with a visible folded-back underside in darker linen. It hangs DOWN under gravity from the hip on viewer's right then curls slightly back like the turned hem of a skirt. Short, maximum one head length of free cloth (30 cm), above knees. Show the fabric continuing seamlessly out of the diagonal waist wrap with two angular compression folds. It must NEVER be straight or rigid, no horizontal projection or bar, no weapon, no belt, no scarf, no trailing strips, no fraying. Clear of hands, never obscuring leg gap. 
+
+
+STRICT SINGLE character isolated full body. Square 2048x2048 PNG, solid pure white #FFFFFF including all edges, NO shadows or ground, full hair to toes with about 10 percent vertical margin top and bottom. Camera exactly chest height, orthographic, at 45 degrees showing the front and anatomical left side (nose points toward viewer left so the loose fold on his left hip is visible on image right). Upright neutral symmetrical A-pose arms straight down and angled 30 degrees out with visible air between hands and hips, relaxed empty hands with fingers naturally together pointing down, feet shoulder width flat, knees straight, head aligned to chest. No crouching. NO other views or graphics. 
+Negative prompt:
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
+Views / BC.png + BOARD_Character.png
+Wide 3:1 orthographic turnaround on pure white with exactly THREE identical studies in a horizontal row: exact straight-on FRONT at left, strict left-facing PROFILE in center and exact straight BACK on right. Identical scale and aligned feet. Upright neutral symmetrical A-pose arms straight down and angled 30 degrees out with visible air between hands and hips, relaxed empty hands with fingers naturally together pointing down, feet shoulder width flat, knees straight, head aligned to chest. No crouching. Garment's free fold hangs on anatomical left (viewer right in front, viewer left in back). Full height margins, no shadows. Three views of one man are intentional.
+Repose the approved first image's exact character. Preserve facial identity, hair, build, garment pattern, muted palette and low-poly surfaces precisely. The second reference guides ONLY polygon treatment, never copy its costume. No added equipment or accessories. 
+The Shrouded, a wiry strong adult male former hospital patient, 1.68m about seven heads tall, compact athletic torso, angular gaunt pale olive human face and cropped dark hair, barefoot with visible toes and bare shins, unarmed with empty open hands. A SINGLE heavy dull warm grey ivory linen burial sheet wraps diagonally several times tightly across both shoulders chest waist and pelvis to above the knees, covering his torso fully. A narrow faded sage woven hem follows the cloth edge. The unique silhouette is the loose asymmetrical overlapping corner of that same wrap on his left rear hip,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+approval sheet, pure white background, flat even
+neutral light
+Priority correction: the loose corner is a soft broad triangular drape with a visible folded-back underside in darker linen. It hangs DOWN under gravity from the hip on viewer's right then curls slightly back like the turned hem of a skirt. Short, maximum one head length of free cloth (30 cm), above knees. Show the fabric continuing seamlessly out of the diagonal waist wrap with two angular compression folds. It must NEVER be straight or rigid, no horizontal projection or bar, no weapon, no belt, no scarf, no trailing strips, no fraying. Clear of hands, never obscuring leg gap. 
+
+
+Wide 3:1 orthographic turnaround on pure white with exactly THREE identical studies in a horizontal row: exact straight-on FRONT at left, strict left-facing PROFILE in center and exact straight BACK on right. Identical scale and aligned feet. Upright neutral symmetrical A-pose arms straight down and angled 30 degrees out with visible air between hands and hips, relaxed empty hands with fingers naturally together pointing down, feet shoulder width flat, knees straight, head aligned to chest. No crouching. Garment's free fold hangs on anatomical left (viewer right in front, viewer left in back). Full height margins, no shadows. Three views of one man are intentional.
+Negative prompt:
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
+Recovery / BC.png + BOARD_Character.png
+SINGLE isolated full body three-quarter front view facing left in post-lunge RECOVERY. Intermediate action distinct from both original poses: front foot planted, back foot drawn back under body, heels settling, knees gently bent, torso rising back up almost upright, one relaxed open hand forward at belt height, opposite arm lowered back, head still tracking left. Visible space between legs, both feet clearly grounded. Hip cloth falling back down. White background no shadow. Square composition.
+Repose the approved first image's exact character. Preserve facial identity, hair, build, garment pattern, muted palette and low-poly surfaces precisely. The second reference guides ONLY polygon treatment, never copy its costume. No added equipment or accessories. 
+The Shrouded, a wiry strong adult male former hospital patient, 1.68m about seven heads tall, compact athletic torso, angular gaunt pale olive human face and cropped dark hair, barefoot with visible toes and bare shins, unarmed with empty open hands. A SINGLE heavy dull warm grey ivory linen burial sheet wraps diagonally several times tightly across both shoulders chest waist and pelvis to above the knees, covering his torso fully. A narrow faded sage woven hem follows the cloth edge. The unique silhouette is the loose asymmetrical overlapping corner of that same wrap on his left rear hip,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+approval sheet, pure white background, flat even
+neutral light
+Priority correction: the loose corner is a soft broad triangular drape with a visible folded-back underside in darker linen. It hangs DOWN under gravity from the hip on viewer's right then curls slightly back like the turned hem of a skirt. Short, maximum one head length of free cloth (30 cm), above knees. Show the fabric continuing seamlessly out of the diagonal waist wrap with two angular compression folds. It must NEVER be straight or rigid, no horizontal projection or bar, no weapon, no belt, no scarf, no trailing strips, no fraying. Clear of hands, never obscuring leg gap. 
+
+
+SINGLE isolated full body three-quarter front view facing left in post-lunge RECOVERY. Intermediate action distinct from both original poses: front foot planted, back foot drawn back under body, heels settling, knees gently bent, torso rising back up almost upright, one relaxed open hand forward at belt height, opposite arm lowered back, head still tracking left. Visible space between legs, both feet clearly grounded. Hip cloth falling back down. White background no shadow. Square composition.
+Negative prompt:
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
+K08 / BOARD_Environment.png + BOARD_Character.png
+Use reference 1 architecture as modular building pieces. Produce ONE empty 16:9 landscape game viewport background for an eye level distance comparison. D1 floor 3, K08 east cloister of the Lazaretto mass burial crypts. No people, no figures, no text. Centered, horizontal camera 1.5 m eye height, horizon EXACTLY halfway up image, vertical FOV 60 degrees. Dark matte broad charcoal flagstones in foreground uninterrupted level through a 4 m wide arch midway into an open 14 m wide and 5 m high vaulted square hall, continuous flat floor stretching away 27 metres. Repeating square piers each side, medical green glass lanterns mounted on side walls, a few plain linen covered stone biers in bays off to sides, restrained indirect muted green light, keep center floor uncluttered DARK midtone. No steps or obstacles. Renaissance plague hospital c. 1500, stylised low-poly game model, chiselled faceted planes, chamfered edges, muted low-saturation hand-painted colours, tarnished brass accents. Reference 2 only guides overall faceting, do not include people. Negative prompt:
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
