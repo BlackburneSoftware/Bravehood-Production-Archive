@@ -1,0 +1,13 @@
+Create a wide landscape clean character turnaround approval sheet of the ONE fully equipped character from image 1. Image 2 style only, 3 body, 4 and 5 equipment. Exactly six equally sized full length depictions of that same fully equipped design, baseline aligned in one horizontal row spaced apart: front, back, left side, 45 degrees, attack windup, recovery. Tall sculptor with oversized pale stone right shoulder through right arm to giant stone hand on viewer LEFT in front view, continuous connection, slim human left arm in brown sleeve. Raise stone arm to smash and stoop in recovery. No labels, no text, no dividers, no other subjects. Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+approval sheet, pure white background, flat even
+neutral light
+ Negative prompt: 
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
