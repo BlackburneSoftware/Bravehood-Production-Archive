@@ -1,0 +1,19 @@
+Wide landscape 2:1 turnaround. EXACTLY FOUR full body renders equally scaled, aligned feet, generous separate white space. From left to right: straight FRONT, straight BACK, true SIDE profile, front 45 degree three-quarter. Rotate camera about identical pose, keep clothing and prop hand consistent. All extremities inside canvas. No shadows, no scene, no captions. Selected design from second reference: 
+ONLY the leftmost A upright columnar body with flat cap and long opaque rectangular face veil. Replace octagon with the hollow DIAMOND focus of middle B. First reference is the mandatory game style board. Second reference is for silhouette selection only. Full colour chunky low polygon 3D mesh game renders. No black silhouettes.
+
+Veiled Oracle, tall slender upright adult seer 2.30m, eight heads, charcoal deep petrol floor length wool robe with austere vertical folds and flared cuffs, narrow tarnished brass belt, flat horizontal dark cap with brass band, opaque pale flax rectangular veil 34 x 56 cm covering every bit of face from cap down to sternum, dark closed shoes, severe column shape. Anatomical RIGHT hand at waist gripping lower tip of one thick hollow tarnished bronze diamond rhombus with open centre 38 cm wide by 48 cm high, held upright clear of torso, no shaft, left hand relaxed. No visible face.,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+full colour approval sheet, pure white background, flat even
+neutral light
+
+Negative prompt: 
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
+Show only the requested views of the same single design. No additional figures.

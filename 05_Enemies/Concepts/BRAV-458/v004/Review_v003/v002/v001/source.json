@@ -1,0 +1,700 @@
+{
+  "rows": [
+    "C01 Muhafız | 0,64 × 0,46 × 1,80 | Kısa kalkan 0,48 × 0,12 × 0,72",
+    "C02 Gözcü | 0,51 × 0,40 × 1,74 | Vizör 0,26 × 0,26 × 0,15",
+    "C03 Haberci | 0,50 × 0,39 × 1,62 | Çanta 0,32 × 0,14 × 0,25",
+    "C04 Savak sorumlusu | 0,83 × 0,56 × 2,02 | Savak anahtarı 0,55 × 0,12 × 1,18",
+    "C05 İnfazcı | 0,72 × 0,52 × 1,90 | Balta 0,46 × 0,14 × 1,26",
+    "C06 Kapı nöbetçisi | 0,61 × 0,46 × 1,78 | Kalkan 0,48 × 0,13 × 1,12",
+    "C07 Avlu komutanı | 0,84 × 0,58 × 2,06 | Sancak 0,55 × 0,12 × 2,14",
+    "C08 Perde taşıyıcısı | 0,56 × 0,44 × 1,76 | Kısa perde çubuğu 0,70 × 0,10 × 0,10",
+    "C09 Yemin bekçisi | 0,81 × 0,59 × 2,04 | Tören kalkanı 0,68 × 0,16 × 0,90",
+    "C10 Oracle | 0,96 × 0,72 × 2,30 | Tören odağı 0,38 × 0,38 × 0,48"
+  ],
+  "geometry": {
+    "issue": "BRAV-430",
+    "status": "PROPOSED_F3_ART_AND_PART_HANDOFF_FOR_REVIEW",
+    "units": "metres",
+    "axis": "Unity XYZ; front room-facing plane local Z=-0.15, rear Z=+0.15; floor/root Y=0; dimensions in metres",
+    "authority": {
+      "accepted": "BRAV42811275 +43011276",
+      "userScope": "UserexplicitlyselectedBRAV430work;Başakassignmentretained",
+      "startComment": "11277",
+      "sourceCommit": "9ca115409fd407cfba69adf1983f50e94fae24bd",
+      "publicationBase": "ac1d600bbaabdbe2339e5e877452e980e89e3bdf",
+      "publicationNote": "Independent docs-only MR against development; accepted428 source is pinned/copied without importing its unmerged code/history."
+    },
+    "F": {
+      "playerHeight": 1.59,
+      "rooms": [
+        {
+          "id": "Entry",
+          "x": 10,
+          "z": 0,
+          "w": 12,
+          "d": 8,
+          "h": 5.2,
+          "authority": "F_ACCEPTED_STARTING_GEOMETRY_11275"
+        },
+        {
+          "id": "Approach",
+          "x": 24,
+          "z": 14,
+          "w": 16,
+          "d": 12,
+          "h": 6,
+          "authority": "F_ACCEPTED_STARTING_GEOMETRY_11275"
+        },
+        {
+          "id": "Antechamber",
+          "x": 42,
+          "z": 14,
+          "w": 12,
+          "d": 12,
+          "h": 5.2,
+          "authority": "F_ACCEPTED_STARTING_GEOMETRY_11275"
+        },
+        {
+          "id": "Court",
+          "x": 68,
+          "z": 14,
+          "w": 32,
+          "d": 28,
+          "h": 6,
+          "authority": "F_ACCEPTED_STARTING_GEOMETRY_11275"
+        },
+        {
+          "id": "Retreat",
+          "x": 42,
+          "z": -12,
+          "w": 16,
+          "d": 12,
+          "h": 4.8,
+          "authority": "F_ACCEPTED_STARTING_GEOMETRY_11275"
+        }
+      ],
+      "corridorClearWidth": 4,
+      "portWidth": 3.2,
+      "localFloorY": 0,
+      "courtCentre": [
+        68,
+        0,
+        14
+      ],
+      "courtRoof": "OPEN_SOURCE_NO_NEW_ROOF"
+    },
+    "D": {
+      "wallThickness": 0.3,
+      "courtInnerBounds_XZ": [
+        52.15,
+        83.85,
+        0.15,
+        27.85
+      ],
+      "courtNetWidthDepth": [
+        31.7,
+        27.7
+      ],
+      "ports": [
+        {
+          "room": "Entry",
+          "side": "W",
+          "xyz": [
+            4,
+            0,
+            0
+          ]
+        },
+        {
+          "room": "Entry",
+          "side": "N",
+          "xyz": [
+            10,
+            0,
+            4
+          ]
+        },
+        {
+          "room": "Entry",
+          "side": "S",
+          "xyz": [
+            10,
+            0,
+            -4
+          ]
+        },
+        {
+          "room": "Approach",
+          "side": "W",
+          "xyz": [
+            16,
+            0,
+            14
+          ]
+        },
+        {
+          "room": "Approach",
+          "side": "E",
+          "xyz": [
+            32,
+            0,
+            14
+          ]
+        },
+        {
+          "room": "Antechamber",
+          "side": "W",
+          "xyz": [
+            36,
+            0,
+            14
+          ]
+        },
+        {
+          "room": "Antechamber",
+          "side": "E",
+          "xyz": [
+            48,
+            0,
+            14
+          ]
+        },
+        {
+          "room": "Court",
+          "side": "W",
+          "xyz": [
+            52,
+            0,
+            14
+          ]
+        },
+        {
+          "room": "Court",
+          "side": "S",
+          "xyz": [
+            68,
+            0,
+            0
+          ]
+        },
+        {
+          "room": "Retreat",
+          "side": "W",
+          "xyz": [
+            34,
+            0,
+            -12
+          ]
+        },
+        {
+          "room": "Retreat",
+          "side": "E",
+          "xyz": [
+            50,
+            0,
+            -12
+          ]
+        }
+      ],
+      "opening": {
+        "width": 3.2,
+        "spring": 2.3,
+        "crown": 3.9,
+        "radius": 1.6,
+        "profile": "12uniform-Xstraightchords,nottruearc/not3.2x3.9rectangularclear",
+        "verticesXY": [
+          [
+            -1.6,
+            2.3
+          ],
+          [
+            -1.3333333333333335,
+            3.1844332774281066
+          ],
+          [
+            -1.0666666666666669,
+            3.4925695879998875
+          ],
+          [
+            -0.7999999999999999,
+            3.685640646055102
+          ],
+          [
+            -0.5333333333333334,
+            3.808494466531301
+          ],
+          [
+            -0.26666666666666683,
+            3.877621275493231
+          ],
+          [
+            2.220446049250313e-16,
+            3.9
+          ],
+          [
+            0.26666666666666683,
+            3.877621275493231
+          ],
+          [
+            0.5333333333333332,
+            3.808494466531301
+          ],
+          [
+            0.7999999999999998,
+            3.685640646055102
+          ],
+          [
+            1.0666666666666664,
+            3.4925695879998884
+          ],
+          [
+            1.3333333333333335,
+            3.1844332774281066
+          ],
+          [
+            1.6000000000000005,
+            2.3
+          ]
+        ]
+      },
+      "approachConnection": {
+        "portAnte": [
+          48,
+          0,
+          14
+        ],
+        "portCourt": [
+          52,
+          0,
+          14
+        ],
+        "length": 4,
+        "clearZ": [
+          12,
+          16
+        ],
+        "portalOpeningZ": [
+          12.4,
+          15.6
+        ],
+        "hostHeights": [
+          5.2,
+          6
+        ]
+      },
+      "courtStraightSolidSpans": {
+        "W": [
+          12.4,
+          12.4
+        ],
+        "S": [
+          14.4,
+          14.4
+        ],
+        "N": [
+          32
+        ],
+        "E": [
+          28
+        ]
+      }
+    },
+    "P": {
+      "portalFamily": {
+        "conceptId": "CVO430_THRESHOLD_FAMILY",
+        "outerWidth": 4,
+        "hostHeights": [
+          5.2,
+          6
+        ],
+        "thickness": 0.3,
+        "jambWidth": 0.4,
+        "headerSourceOpeningRetained": true,
+        "parts": [
+          "JAMB_L",
+          "JAMB_R",
+          "HEADER_H520_OR_H600",
+          "THRESHOLD_SURFACE_RESERVE"
+        ],
+        "rootPivot": "floorcentreofsourceport",
+        "partPivots": [
+          {
+            "variant": 5.2,
+            "id": "JAMB_L",
+            "boundsSize": [
+              0.4,
+              2.3,
+              0.3
+            ],
+            "pivotXYZ": [
+              -1.8,
+              1.15,
+              0
+            ],
+            "pivotType": "static bounding-box centre",
+            "shape": "rectangular jamb below spring",
+            "classification": "P"
+          },
+          {
+            "variant": 5.2,
+            "id": "JAMB_R",
+            "boundsSize": [
+              0.4,
+              2.3,
+              0.3
+            ],
+            "pivotXYZ": [
+              1.8,
+              1.15,
+              0
+            ],
+            "pivotType": "static bounding-box centre",
+            "shape": "rectangular jamb below spring",
+            "classification": "P"
+          },
+          {
+            "variant": 5.2,
+            "id": "HEADER",
+            "boundsSize": [
+              4,
+              2.9000000000000004,
+              0.3
+            ],
+            "pivotXYZ": [
+              0,
+              3.75,
+              0
+            ],
+            "pivotType": "static bounding-box centre",
+            "shape": "header above spring with exact D arch opening subtracted; not solid rectangle",
+            "classification": "P"
+          },
+          {
+            "variant": 5.2,
+            "id": "THRESHOLD_SURFACE_RESERVE",
+            "boundsSize": [
+              3.2,
+              0,
+              0.6
+            ],
+            "pivotXYZ": [
+              0,
+              0,
+              0
+            ],
+            "pivotType": "floor port centre",
+            "shape": "material domain on EXISTING floor; zero added slab/collider/step",
+            "classification": "P"
+          },
+          {
+            "variant": 6,
+            "id": "JAMB_L",
+            "boundsSize": [
+              0.4,
+              2.3,
+              0.3
+            ],
+            "pivotXYZ": [
+              -1.8,
+              1.15,
+              0
+            ],
+            "pivotType": "static bounding-box centre",
+            "shape": "rectangular jamb below spring",
+            "classification": "P"
+          },
+          {
+            "variant": 6,
+            "id": "JAMB_R",
+            "boundsSize": [
+              0.4,
+              2.3,
+              0.3
+            ],
+            "pivotXYZ": [
+              1.8,
+              1.15,
+              0
+            ],
+            "pivotType": "static bounding-box centre",
+            "shape": "rectangular jamb below spring",
+            "classification": "P"
+          },
+          {
+            "variant": 6,
+            "id": "HEADER",
+            "boundsSize": [
+              4,
+              3.7,
+              0.3
+            ],
+            "pivotXYZ": [
+              0,
+              4.15,
+              0
+            ],
+            "pivotType": "static bounding-box centre",
+            "shape": "header above spring with exact D arch opening subtracted; not solid rectangle",
+            "classification": "P"
+          },
+          {
+            "variant": 6,
+            "id": "THRESHOLD_SURFACE_RESERVE",
+            "boundsSize": [
+              3.2,
+              0,
+              0.6
+            ],
+            "pivotXYZ": [
+              0,
+              0,
+              0
+            ],
+            "pivotType": "floor port centre",
+            "shape": "material domain on EXISTING floor; zero added slab/collider/step",
+            "classification": "P"
+          }
+        ],
+        "archSurfaceDomains": 12,
+        "archSurfaceBand": 0.24,
+        "thresholdSurface": {
+          "width": 3.2,
+          "depth": 0.6,
+          "topY": 0,
+          "collision": "NONE_materialdomainonly;nofloating/raisedslab",
+          "noNewTransport": true
+        },
+        "doorLeavesHinges": "NOT_IN_SCOPE_NOT_ADDED",
+        "partJointY": 2.3,
+        "instanceDatums": [
+          {
+            "id": "ANTE_E",
+            "xyz": [
+              48,
+              0,
+              14
+            ],
+            "hostHeight": 5.2,
+            "artYawDegrees": 90,
+            "roomFacingNormal": [
+              -1,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "COURT_W",
+            "xyz": [
+              52,
+              0,
+              14
+            ],
+            "hostHeight": 6,
+            "artYawDegrees": -90,
+            "roomFacingNormal": [
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "orientationNote": "Source mesh header yaw is geometry-only. Proposed art yaw maps local front -Z to room interior; no source port datum moves."
+      },
+      "boundaryModule": {
+        "conceptId": "CVO430_BOUNDARY_REFERENCE_4M",
+        "length": 4,
+        "height": 6,
+        "thickness": 0.3,
+        "datumRoot": [
+          0,
+          0,
+          0
+        ],
+        "matingDatums": [
+          [
+            -2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "parts": {
+          "BODY": {
+            "width": 4,
+            "height": 5.7,
+            "thickness": 0.3,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "pivotXYZ": [
+              0,
+              2.85,
+              0
+            ]
+          },
+          "CAP": {
+            "width": 4,
+            "height": 0.3,
+            "thickness": 0.3,
+            "origin": [
+              0,
+              5.7,
+              0
+            ],
+            "pivotXYZ": [
+              0,
+              5.85,
+              0
+            ]
+          },
+          "FLUSH_INLAY": {
+            "collision": "NONE",
+            "material": "mattebrassnotemissive",
+            "domains": [
+              {
+                "xRange": [
+                  -1.575,
+                  -1.545
+                ],
+                "yRange": [
+                  0.35,
+                  5.6
+                ],
+                "z": -0.15
+              },
+              {
+                "xRange": [
+                  1.545,
+                  1.575
+                ],
+                "yRange": [
+                  0.35,
+                  5.6
+                ],
+                "z": -0.15
+              }
+            ],
+            "definition": "P surface/material domains only, no distinct floating geometry or collider"
+          }
+        },
+        "repeatPitch": 4
+      },
+      "surfaceDesign": {
+        "stone": "quietbroadfacetedplanes",
+        "chamferWidth": 0.04,
+        "recessDepth": 0.015,
+        "limit": "insideexistingwallsolid;nointrusionintoacceptedroomorport",
+        "reliefNoProtrusion": true,
+        "readability": "lightdryfloor,darkerstone,controlledmattemetal;noemissiveextractioncue"
+      },
+      "reviewAssemblies": {
+        "thresholdPairInstances": 2,
+        "straightRepeatInstances": 2,
+        "corner": "45degreejointprocessingproposal;notnewshippingpiece",
+        "courtTakeoff": "27full4mprofiles+2cut2mclosures+2outer4mportalhosts=120m underP4mgrid;conditionalreferenceonlyNOTapprovedproductionBOM",
+        "cutClosures": {
+          "count": 2,
+          "length": 2,
+          "positionRangesX": [
+            [
+              64,
+              66
+            ],
+            [
+              70,
+              72
+            ]
+          ],
+          "wall": "South"
+        },
+        "noFullFloorArtOrder": true,
+        "cornerDetail": {
+          "joint": "45 degree mitre",
+          "wallThickness": 0.3,
+          "outerAllowance": 0.15,
+          "nominalLengthMeaning": "centreline pitch; outer mitred tip may need +0.15 stock at each outer end",
+          "stockHold": "Do not fabricate all corners as exact4.0m outer-AABB pieces; end cuts/stock length require owner acceptance",
+          "northPolygonXZ": [
+            [
+              -4,
+              -0.15
+            ],
+            [
+              -0.15,
+              -0.15
+            ],
+            [
+              0.15,
+              0.15
+            ],
+            [
+              -4,
+              0.15
+            ]
+          ],
+          "eastPolygonXZ": [
+            [
+              -0.15,
+              -4
+            ],
+            [
+              0.15,
+              -4
+            ],
+            [
+              0.15,
+              0.15
+            ],
+            [
+              -0.15,
+              -0.15
+            ]
+          ],
+          "classification": "P"
+        }
+      },
+      "cameraDiagnostic": {
+        "eyeHeight": 1.5,
+        "standOff": 4,
+        "verticalFOVdegrees": 65,
+        "aspect": [
+          16,
+          9
+        ],
+        "viewport": [
+          1120,
+          630
+        ],
+        "role": "analytical diagram only; not native camera or runtime test"
+      }
+    },
+    "UNKNOWN_HOLD": {
+      "Oracle": [
+        "bodyradiusheight",
+        "reach",
+        "move/displacement",
+        "cast/hazard",
+        "encounterroster",
+        "bosscameraenvelope"
+      ],
+      "globalFloorElevations": true,
+      "interFloorTransport": true,
+      "F2cap57ToF3local0": "Pcoplanarassumptiononly",
+      "sensitivityRadii": [
+        4,
+        6,
+        8
+      ],
+      "radiiMeaning": "PemptyspacesensitivityNOTapprovedcombatclearance",
+      "centre": "EMPTY;nodecor/statue/throne",
+      "F3ArtAcceptance": "PENDING_MUSTAFA",
+      "productionMeshUVMaterialLODCollision": "NOT_PRODUCED_BY_THIS_DESIGN_TASK"
+    }
+  }
+}

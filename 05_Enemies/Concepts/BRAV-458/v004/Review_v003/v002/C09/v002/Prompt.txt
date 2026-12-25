@@ -1,0 +1,19 @@
+Create a wide landscape 3:2 silhouette approval sheet. EXACTLY THREE full-length black silhouette alternatives of ONE role side by side on a shared baseline, left to right, evenly spaced with broad white gaps, no labels. Single solid pure BLACK cut-paper fill, white negative spaces between limbs and objects, zero interior detail, no shading, no ground or shadow. Use the attached board only for proportions, chunky angular outline and period. A tall high-waisted with narrow planted legs and upright squared shoulders, shield extended to side; B massive barrel torso in a crouched wide forward brace behind shield, broad helmet; C long flaring coat, leaning back on rear leg in three-quarter posture, low shield beside knee. Keep part of shield clear of body in white space. No weapons.
+Underlying design brief:
+
+Oath keeper, imposing elite human guard, 2.04m, seven heads, broad wool coat with restrained iron shoulders, simple open kettle helm, heavy boots, one upright blunt clipped-corner ceremonial shield 68cm wide 90cm high on left forearm, right hand empty, a great broad unmarked octagonal slab shield presented face on with clipped corners clearly visible beyond body,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+silhouette approval sheet, pure white background, flat even
+neutral light
+
+Avoid: 
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
+This is the silhouette phase: show three options of the same role only, no other characters. Render all materials, face and colour as solid black silhouettes. Full feet, generous margins.

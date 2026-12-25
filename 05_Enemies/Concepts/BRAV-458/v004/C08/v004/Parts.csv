@@ -1,0 +1,4 @@
+﻿Kod;No;Dosya veya yöntem;Parça;En × derinlik × yükseklik P (m);Taşıma merkezi XYZ P;Bağlantı ve pivot P;Malzeme;Durum
+C08;1;BRAV-458_C08Carrier_45.png;Gövde;0,56 × 0,44 × 1,76;0,00 / 0,88 / 0,00;Taban merkezi;Mat keten, deri;Kullanıcı onayladı
+C08;2;BRAV-458_C08Rod_45.png;Kısa perde çubuğu;0,70 × 0,10 × 0,10;0,25 / 1,24 / 0,34;Sağ avuç · mil ortası;Ahşap, pirinç halkalar;Kullanıcı onayladı
+C08;3;Blender;Kısa perde;0,54 × 0,03 × 0,46;0,25 / 0,96 / 0,34;Üst orta · çubuk altı;İnce keten;Blender ayrıntısı

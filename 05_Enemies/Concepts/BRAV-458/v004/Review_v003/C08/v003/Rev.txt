@@ -1,0 +1,19 @@
+Edit the THIRD reference image, the four-view turnaround sheet. Preserve its exact character design, proportions, colours and clothing. Keep full body and white background. Wide 2:1. Four separate views in a row: FRONT, BACK, SIDE, 45°. Mirror each individual figure horizontally IN PLACE to correct handedness. For front view put red cloth on LEFT EDGE of image, outside his right hip, empty hand on screen right. Back view red cloth on screen RIGHT. Side view facing left. Last pose a 45 degree view facing left carrying rod to screen left. Underlying silhouette selection: 
+ONLY the leftmost lanky, forward leaning long stride silhouette A. First reference is the mandatory game style board. Second reference is for silhouette selection only. Full colour chunky low polygon 3D mesh game renders. No black silhouettes.
+
+Lean adult male curtain bearer, 1.76m, 7.5 heads, angular gaunt face, hooked planar nose, soft flat umber cap, short faded moss-green belted tunic, russet hood folded down at neck, fitted dark umber hose, leather ankle shoes, right hand gripping midpoint of a horizontal dark wooden rod 70 cm wide with two knobs and short muted oxblood rectangular linen curtain 54 x 46 cm below it with stepped hem on two loops, hunched long neck, long legs, right arm extended slightly forward holding rod at waist height crosswise to travel. Keep drape clear of legs, left hand empty,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+full colour approval sheet, pure white background, flat even
+neutral light
+
+Negative prompt: 
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
+Show only the requested views of the same single design. No additional figures.

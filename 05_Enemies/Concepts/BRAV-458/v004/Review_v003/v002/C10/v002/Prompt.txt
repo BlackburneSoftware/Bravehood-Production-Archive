@@ -1,0 +1,19 @@
+Create a wide landscape 3:2 silhouette approval sheet. EXACTLY THREE full-length black silhouette alternatives of ONE role side by side on a shared baseline, left to right, evenly spaced with broad white gaps, no labels. Single solid pure BLACK cut-paper fill, white negative spaces between limbs and objects, zero interior detail, no shading, no ground or shadow. Use the attached board only for proportions, chunky angular outline and period. A tall columnar motionless pose, narrow rectangular face veil falling vertically past chin from flat square cap, hollow upright octagon held beside waist; B broad pyramidal bell robe, bowed head under strongly projecting triangular folded veil, bent arm presenting hollow diamond at shoulder; C elongated leaning pose taking a step, wide angular trapezoid veil from a broad flat headband, lowered arm offering a thick hollow round ring. No crown, no floating, no magic.
+Underlying design brief:
+
+Veiled Oracle, solemn adult human seer, 2.30m, eight heads, heavy floor length ceremonial robe, fully opaque face drape hanging from brow band; one hand grasps the base of a small hollow thick bronze ritual loop 38cm wide 48cm high, a distinct flat veiled head outline, held hollow focus isolated in white space at arm length with a clean white hole, no staff,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+silhouette approval sheet, pure white background, flat even
+neutral light
+
+Avoid: 
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
+This is the silhouette phase: show three options of the same role only, no other characters. Render all materials, face and colour as solid black silhouettes. Full feet, generous margins.
