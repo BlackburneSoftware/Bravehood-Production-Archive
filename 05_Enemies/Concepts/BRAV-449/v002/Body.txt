@@ -1,0 +1,18 @@
+Create a single isolated square 2048 x 2048 Tripo body reference. Only the man from the second reference, exact face, hair, green short sleeve tunic, linen apron, waist belt, trousers and boots. REMOVE jar and REMOVE entire red bracer and cuffs. Both forearms completely bare matching skin. Relaxed EMPTY open bare hands fingers slightly separated. Full body symmetrical neutral A-pose with both arms straight down and out 45 degrees away from body, feet shoulder width. Turn whole figure 45 degrees toward screen right, chest-level camera orthographic, full head to soles with 10 percent margin. Pure #FFFFFF no floor or shadow. First reference is style only. 
+Alchemical Orderly, adult human worker, 7 heads tall, heavy closed linen apron with bare forearms, closed flared apron,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+45 degree three-quarter chest height, pure white background, flat even
+neutral light
+
+Negative prompt per individual variant:
+
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
+

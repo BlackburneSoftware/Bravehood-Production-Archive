@@ -1,0 +1,21 @@
+Make a single wide horizontal silhouette selection sheet with exactly THREE alternate designs of the SAME enemy evenly spaced left to right, shared foot baseline, similar height, 8% margins. For this stage render ONLY the flat pitch black filled alpha masks of the following character designs on pure white. Zero internal lines, highlights, gray, face details or color. Use attached character board for angular low poly human proportions only. No knight equipment. All full length front three-quarter facing slightly toward screen right. Each has a distinctly heavy flared single bracer on anatomical right forearm (viewer left) and in that hand carries a squat sealed ceramic sample jar from a rigid arch handle, visible white hole under handle. Vessel with handle is 26% of human height, width 17%, thick chamfered shoulders, flat base and short stopper. Clear white air between vessel and leg. Other hand empty. 
+Left A: upright tall, long straight mid-calf closed apron, fitted cloth coif, lowered arm, narrow stance. Center B: broad compact torso, pronounced wide planted stance, short knee-length trapezoid apron, cropped angular hair, right elbow cocked prominently outward as weight shifts before lift, vessel still low. Right C: stooped long-backed, leaning forward in a staggered step toward screen right, low slung head with tied cloth cap, apron angled, vessel trails behind hip to screen left. Ordinary hospital workers, no weapons or armor except bracer.
+Underlying model brief (output its solid black silhouettes only):
+
+Alchemical Orderly, adult human worker, 7 heads tall, heavy closed linen apron and single leather bracer, side carried sample jar,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+approval sheet, pure white background, flat even
+neutral light
+
+Negative prompt per individual variant:
+
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
+Final composition: three separate black silhouettes A B C on one continuous white field, no labels.

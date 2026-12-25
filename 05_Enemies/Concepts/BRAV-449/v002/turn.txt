@@ -1,0 +1,18 @@
+Reconstruct ONLY the middle broad planted man B of the silhouette strip. Production low polygon 3D game mesh turnaround on white. Same angular style as Knight, human adult male 1.78m 7 heads, cropped dark brown blocky hair clean shaven, broad shoulders, sturdy build. Muted sage green elbow-length tunic with a closed heavy warm flax linen bib apron from collarbone to knee with broad trapezoid hem tied behind with flat umber waist band, brown trousers, brown leather boots. Single chunky dark oxblood leather vambrace with thin dull brass cuff rims on anatomical right forearm ONLY (viewer left when facing front), bare hands, other forearm bare. Right hand carries squat faceted umber earthenware sample jar with short sealed stopper and rigid arched dark leather grip, 0.30m wide and 0.46m including handle. No extra props, no armor, no weapons. Match actual low-poly in-game model reference precisely in shading, face planes and textures. Wide landscape horizontal lineup exactly four equal-height full body views of this one identical character, front, back, right side profile facing screen right, front-right 45 degree. Same planted stance with right elbow cocked out and jar hanging clear of right thigh. Keep anatomical handedness correct, jar on viewer right in rear view. All boots and heads in frame. No lettering. Negative applies per view. 
+Alchemical Orderly, adult human worker, 7 heads tall, heavy closed linen apron and single leather bracer, side carried sample jar,
+Renaissance plague hospital c. 1500, stylised low-poly game character in the style of the attached reference images,
+authored hand-placed planes, visibly faceted flat-shaded surfaces, hand-painted flat colour with broad value shapes,
+muted desaturated palette (forest green, oxblood, umber, charcoal, tarnished brass), stern face with a large square
+planar nose, angular jaw, thick brows, small eyes, hair as sculpted masses, heavy cloth with few broad folds,
+character design review, pure white background, flat even
+neutral light
+
+Negative prompt per individual variant:
+
+photorealistic, photo, realistic, hyperrealistic, PBR, physically based, cinematic, film still, concept art painting,
+subsurface skin, skin pores, stubble, individual hair strands, dirt overlay, grime, rust streaks, micro scratches,
+blood splatter, gore, wet shine, depth of field, bokeh, film grain, dramatic rim light, volumetric light, fog, smoke,
+glow, bloom, text, letters, logo, signage, watermark, frame, UI, modern clothing, electric lamp, light bulb, gas lamp,
+riveted steel plate, gears, pipes, gauge, rails, firearms, cropped, multiple characters, collage
+
+
